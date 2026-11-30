@@ -32,7 +32,7 @@ UID:foys-match-514147@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260904T210000
 DURATION:PT2H
-SUMMARY:B.O.B. VSE-1 64 - 44 River Trotters VSE-2
+SUMMARY:B.O.B. VSE-1 64 - 44 River Trotters VSE-2*
 DESCRIPTION:Status: Final\nUitslag: 64 - 44\nFOYS wedstrijd-ID: 514147
 LOCATION:Sporthal Carla de Liefde\, Polderlaan 4\, 3261ZA OUD-BEIJERLAND
 STATUS:CONFIRMED
@@ -252,7 +252,7 @@ UID:foys-match-502597@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260919T124500
 DURATION:PT2H
-SUMMARY:Zoebas V22-1 58 - 37 B.O.B. V22-1
+SUMMARY:Zoebas V22-1* 58 - 37 B.O.B. V22-1
 DESCRIPTION:Vrouwen U22 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 58 - 37\nFOYS wedstrijd-ID: 502597
 LOCATION:Noordhove\, Lijnbaan 311\, 2728AG ZOETERMEER
 STATUS:CONFIRMED
@@ -1633,7 +1633,7 @@ DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261128T093000
 DURATION:PT2H
 SUMMARY:Waterdragers X10-1 16 - 49 B.O.B. X10-1
-DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Planned\nUitslag: 16 - 49\nFOYS wedstrijd-ID: 491976
+DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 16 - 49\nFOYS wedstrijd-ID: 491976
 LOCATION:Parkzoomhal\, Iersestraat 15\, 2912TH NIEUWERKERK AD IJSSEL
 STATUS:CONFIRMED
 END:VEVENT
@@ -1772,7 +1772,7 @@ UID:foys-match-501440@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261128T193000
 DURATION:PT2H
-SUMMARY:B.O.B. M18-2 20 - 0 Marathon M18-2*
+SUMMARY:B.O.B. M18-2 20 - 0 Marathon M18-2**
 DESCRIPTION:Mannen U18 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 20 - 0\nFOYS wedstrijd-ID: 501440
 LOCATION:Sporthal Carla de Liefde\, Polderlaan 4\, 3261ZA OUD-BEIJERLAND
 STATUS:CONFIRMED
