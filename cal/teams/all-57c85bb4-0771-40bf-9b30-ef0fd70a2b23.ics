@@ -42,7 +42,7 @@ UID:foys-match-494530@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260912T113000
 DURATION:PT2H
-SUMMARY:Springfield X12-3 24 - 74 BV Schijndel X12-1
+SUMMARY:Springfield X12-3* 24 - 74 BV Schijndel X12-1
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 24 - 74\nFOYS wedstrijd-ID: 494530
 LOCATION:De Run\, Runweg 11\, 5258BK BERLICUM NB
 STATUS:CONFIRMED
@@ -142,7 +142,7 @@ UID:foys-match-494536@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260919T091500
 DURATION:PT2H
-SUMMARY:OBC X12-3* 29 - 36 Springfield X12-3
+SUMMARY:OBC X12-3* 29 - 36 Springfield X12-3*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 29 - 36\nFOYS wedstrijd-ID: 494536
 LOCATION:De Ruivert\, de Ruivert 3\, 5342CM OSS
 STATUS:CONFIRMED
@@ -332,7 +332,7 @@ UID:foys-match-494542@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260927T113000
 DURATION:PT2H
-SUMMARY:Springfield X12-3 44 - 58 OBC X12-2
+SUMMARY:Springfield X12-3* 44 - 58 OBC X12-2
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 44 - 58\nFOYS wedstrijd-ID: 494542
 LOCATION:De Run\, Runweg 11\, 5258BK BERLICUM NB
 STATUS:CONFIRMED
@@ -492,7 +492,7 @@ UID:foys-match-494549@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261004T130000
 DURATION:PT2H
-SUMMARY:Den Dungk X12-2 38 - 20 Springfield X12-3
+SUMMARY:Den Dungk X12-2 38 - 20 Springfield X12-3*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 38 - 20\nFOYS wedstrijd-ID: 494549
 LOCATION:De Misse\, Jacobskamp 37\, 5275BJ DEN DUNGEN
 STATUS:CONFIRMED
@@ -522,7 +522,7 @@ UID:foys-match-494553@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261010T113000
 DURATION:PT2H
-SUMMARY:Springfield X12-3 54 - 32 Ardito X12-1
+SUMMARY:Springfield X12-3* 54 - 32 Ardito X12-1
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 54 - 32\nFOYS wedstrijd-ID: 494553
 LOCATION:De Run\, Runweg 11\, 5258BK BERLICUM NB
 STATUS:CONFIRMED
@@ -662,7 +662,7 @@ UID:foys-match-494558@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261031T093000
 DURATION:PT2H
-SUMMARY:Slamdunk '97 X12-1 65 - 35 Springfield X12-3
+SUMMARY:Slamdunk '97 X12-1 65 - 35 Springfield X12-3*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 65 - 35\nFOYS wedstrijd-ID: 494558
 LOCATION:'t Vijfeiken\, 't Vijfeiken 53\, 5384ER HEESCH
 STATUS:CONFIRMED
@@ -802,7 +802,7 @@ UID:foys-match-494564@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261108T113000
 DURATION:PT2H
-SUMMARY:Springfield X12-3 18 - 68 BV Rush X12-1
+SUMMARY:Springfield X12-3* 18 - 68 BV Rush X12-1
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 18 - 68\nFOYS wedstrijd-ID: 494564
 LOCATION:De Run\, Runweg 11\, 5258BK BERLICUM NB
 STATUS:CONFIRMED
@@ -932,7 +932,7 @@ UID:foys-match-494572@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261114T150000
 DURATION:PT2H
-SUMMARY:Attacus X12-2 69 - 31 Springfield X12-3
+SUMMARY:Attacus X12-2 69 - 31 Springfield X12-3*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 69 - 31\nFOYS wedstrijd-ID: 494572
 LOCATION:Zwijsen\, Pr W Alexander Sportprk 15\, 5461XL VEGHEL
 STATUS:CONFIRMED
@@ -1042,8 +1042,8 @@ UID:foys-match-494575@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261122T143000
 DURATION:PT2H
-SUMMARY:Springfield X12-3 - Slamdunk '97 X12-2
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 494575
+SUMMARY:Springfield X12-3* 0 - 20 Slamdunk '97 X12-2
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 0 - 20\nFOYS wedstrijd-ID: 494575
 LOCATION:De Run\, Runweg 11\, 5258BK BERLICUM NB
 STATUS:CONFIRMED
 END:VEVENT
@@ -1152,7 +1152,7 @@ UID:foys-match-494585@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261129T111500
 DURATION:PT2H
-SUMMARY:Springfield X12-3 16 - 66 The Black Eagles X12-3
+SUMMARY:Springfield X12-3* 16 - 66 The Black Eagles X12-3
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 16 - 66\nFOYS wedstrijd-ID: 494585
 LOCATION:De Run\, Runweg 11\, 5258BK BERLICUM NB
 STATUS:CONFIRMED
@@ -1242,7 +1242,7 @@ UID:foys-match-494588@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T130000
 DURATION:PT2H
-SUMMARY:Attacus X12-3 - Springfield X12-3
+SUMMARY:Attacus X12-3 - Springfield X12-3*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 494588
 LOCATION:Zwijsen\, Pr W Alexander Sportprk 15\, 5461XL VEGHEL
 STATUS:CONFIRMED

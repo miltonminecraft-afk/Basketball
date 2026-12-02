@@ -22,7 +22,7 @@ UID:foys-match-500546@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260911T184500
 DURATION:PT2H
-SUMMARY:BV Volharding M16-1 48 - 62 BV Souburg M16-1
+SUMMARY:BV Volharding M16-1 48 - 62 BV Souburg M16-1*
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 48 - 62\nFOYS wedstrijd-ID: 500546
 LOCATION:Omnium\, Zwembadweg 3\, 4463AB GOES
 STATUS:CONFIRMED
@@ -122,7 +122,7 @@ UID:foys-match-500553@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260919T150000
 DURATION:PT2H
-SUMMARY:BV Souburg M16-1 64 - 39 Scheldesport Basketball M16-1
+SUMMARY:BV Souburg M16-1* 64 - 39 Scheldesport Basketball M16-1
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 64 - 39\nFOYS wedstrijd-ID: 500553
 LOCATION:Het Kroonjuweel\, Kroonjuweel 5\, 4388MD OOST-SOUBURG
 STATUS:CONFIRMED
@@ -192,7 +192,7 @@ UID:foys-match-500560@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260926T190000
 DURATION:PT2H
-SUMMARY:Marathon M16-3** 56 - 84 BV Souburg M16-1
+SUMMARY:Marathon M16-3** 56 - 84 BV Souburg M16-1*
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 56 - 84\nFOYS wedstrijd-ID: 500560
 LOCATION:Sporthal Baskensburg\, President Rooseveltlaan 733\, 4383NG VLISSINGEN
 STATUS:CONFIRMED
@@ -222,7 +222,7 @@ UID:foys-match-500564@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261002T190000
 DURATION:PT2H
-SUMMARY:BV Souburg M16-1 85 - 84 Simple Dribble M16-1
+SUMMARY:BV Souburg M16-1* 85 - 84 Simple Dribble M16-1
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 85 - 84\nFOYS wedstrijd-ID: 500564
 LOCATION:Het Kroonjuweel\, Kroonjuweel 5\, 4388MD OOST-SOUBURG
 STATUS:CONFIRMED
@@ -322,7 +322,7 @@ UID:foys-match-500573@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261010T160000
 DURATION:PT2H
-SUMMARY:WBB Giants M16-2 83 - 37 BV Souburg M16-1
+SUMMARY:WBB Giants M16-2 83 - 37 BV Souburg M16-1*
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 83 - 37\nFOYS wedstrijd-ID: 500573
 LOCATION:Tuinwijk\, Florastraat 90\, 4613CT BERGEN OP ZOOM
 STATUS:CONFIRMED
@@ -362,7 +362,7 @@ UID:foys-match-500579@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261031T140000
 DURATION:PT2H
-SUMMARY:WBB Giants M16-3 59 - 50 BV Souburg M16-1
+SUMMARY:WBB Giants M16-3 59 - 50 BV Souburg M16-1*
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 59 - 50\nFOYS wedstrijd-ID: 500579
 LOCATION:Tuinwijk\, Florastraat 90\, 4613CT BERGEN OP ZOOM
 STATUS:CONFIRMED
@@ -442,7 +442,7 @@ UID:foys-match-500585@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261107T150000
 DURATION:PT2H
-SUMMARY:BV Souburg M16-1 43 - 71 Blauw-Wit M16-3
+SUMMARY:BV Souburg M16-1* 43 - 71 Blauw-Wit M16-3
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 43 - 71\nFOYS wedstrijd-ID: 500585
 LOCATION:Het Kroonjuweel\, Kroonjuweel 5\, 4388MD OOST-SOUBURG
 STATUS:CONFIRMED
@@ -492,7 +492,7 @@ UID:foys-match-500590@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261114T100000
 DURATION:PT2H
-SUMMARY:Sparta Go M16-1* 62 - 61 BV Souburg M16-1
+SUMMARY:Sparta Go M16-1* 62 - 61 BV Souburg M16-1*
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 62 - 61\nFOYS wedstrijd-ID: 500590
 LOCATION:Sporthal De Gooye\, Hondsgalgweg 1\, 3247XW DIRKSLAND
 STATUS:CONFIRMED
@@ -612,8 +612,8 @@ UID:foys-match-500596@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261121T160000
 DURATION:PT2H
-SUMMARY:BV Souburg M16-1 - Blauw-Wit M16-2
-DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 500596
+SUMMARY:BV Souburg M16-1* 0 - 20 Blauw-Wit M16-2
+DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 0 - 20\nFOYS wedstrijd-ID: 500596
 LOCATION:Het Kroonjuweel\, Kroonjuweel 5\, 4388MD OOST-SOUBURG
 STATUS:CONFIRMED
 END:VEVENT
@@ -652,7 +652,7 @@ UID:foys-match-500599@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261128T123000
 DURATION:PT2H
-SUMMARY:Vossenberg M16-1 46 - 72 BV Souburg M16-1
+SUMMARY:Vossenberg M16-1 46 - 72 BV Souburg M16-1*
 DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 46 - 72\nFOYS wedstrijd-ID: 500599
 LOCATION:De Beuk\, Beukenlaan 4\, 4731CG OUDENBOSCH
 STATUS:CONFIRMED

@@ -902,20 +902,10 @@ UID:foys-match-502786@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261211T204500
 DURATION:PT2H
-SUMMARY:Peatminers V22-1 - BV Orca's V22-2
-DESCRIPTION:Vrouwen U22 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 502786
+SUMMARY:AFGELAST: Peatminers V22-1 - BV Orca's V22-2
+DESCRIPTION:Vrouwen U22 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Cancelled\nFOYS wedstrijd-ID: 502786
 LOCATION:De Stamper\, Schout Doddestraat 11\, 7671GT VRIEZENVEEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513962@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20261211T210000
-DURATION:PT2H
-SUMMARY:Amical MSE-1 - Peatminers MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513962
-LOCATION:Diekmanhal\, J.J. van Deinselaan 22\, 7541BR ENSCHEDE
-STATUS:CONFIRMED
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-491835@basketball-agenda
@@ -1155,6 +1145,16 @@ DURATION:PT2H
 SUMMARY:Peatminers MSE-2 - Amical MSE-2
 DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 509613
 LOCATION:De Stamper\, Schout Doddestraat 11\, 7671GT VRIEZENVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-513962@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270326T210000
+DURATION:PT2H
+SUMMARY:Amical MSE-1 - Peatminers MSE-1
+DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513962
+LOCATION:Diekmanhal\, J.J. van Deinselaan 22\, 7541BR ENSCHEDE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
