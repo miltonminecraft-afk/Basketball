@@ -88,6 +88,36 @@ LOCATION:Friendship Sports Centre\, Beemsterstraat 652\, 1027ED AMSTERDAM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-536316@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T110000
+DURATION:PT2H
+SUMMARY:s.c. DeVeDo RSE-2 - BC Langstraat Shooters RSE-1
+DESCRIPTION: Rolstoel Senioren beker (kwartfinale) - Kwartfinale Rolstoel Mannen Senioren\nStatus: Planned\nFOYS wedstrijd-ID: 536316
+LOCATION:Sportcentrum Zanderij\, Oude Telgterweg 205\, 3853PG ERMELO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536318@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T140000
+DURATION:PT2H
+SUMMARY:Rotterdam Basketbal RSE-1 - s.c. DeVeDo RSE-2
+DESCRIPTION: Rolstoel Senioren beker (kwartfinale) - Kwartfinale Rolstoel Mannen Senioren\nStatus: Planned\nFOYS wedstrijd-ID: 536318
+LOCATION:Sportcentrum Zanderij\, Oude Telgterweg 205\, 3853PG ERMELO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536320@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T170000
+DURATION:PT2H
+SUMMARY:s.c. DeVeDo RSE-2 - SC Antilope Utrecht RSE-1
+DESCRIPTION: Rolstoel Senioren beker (kwartfinale) - Kwartfinale Rolstoel Mannen Senioren\nStatus: Planned\nFOYS wedstrijd-ID: 536320
+LOCATION:Sportcentrum Zanderij\, Oude Telgterweg 205\, 3853PG ERMELO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-523247@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270123T121500

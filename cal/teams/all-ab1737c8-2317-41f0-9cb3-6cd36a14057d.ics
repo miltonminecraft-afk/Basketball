@@ -2068,16 +2068,6 @@ LOCATION:Sportcentrum UT\, De Hems 20\, 7522NL ENSCHEDE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-510455@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20261212T121500
-DURATION:PT2H
-SUMMARY:Quintas MSE-1 - BV Orca's MSE-3
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510455
-LOCATION:De Hege Fonnen\, Betelgeuze 2\, 8531MV LEMMER
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-513325@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T143000
@@ -2495,6 +2485,16 @@ DURATION:PT2H
 SUMMARY:BV Orca's VSE-1 - CBV Binnenland VSE-2
 DESCRIPTION:Vrouwen Senioren Landelijk - Promotiedivisie\nStatus: Planned\nFOYS wedstrijd-ID: 506525
 LOCATION:Sporthal de Vlechttuinen\, Vlechttuinen 8\, 8322BA URK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-510455@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270227T121500
+DURATION:PT2H
+SUMMARY:Quintas MSE-1 - BV Orca's MSE-3
+DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510455
+LOCATION:De Hege Fonnen\, Betelgeuze 2\, 8531MV LEMMER
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
