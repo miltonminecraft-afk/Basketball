@@ -98,16 +98,6 @@ LOCATION:Gomarus College\, Vondelpad 3\, 9721LX GRONINGEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-507070@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20261212T173000
-DURATION:PT2H
-SUMMARY:BV Exercitia '73 MSE-1 - Bedum Blues MSE-1*
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 507070
-LOCATION:Sporthal Groote Veen\, Boomgaard 7\, 9761TM EELDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-507077@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270109T183000
@@ -214,6 +204,16 @@ DTSTART;TZID=Europe/Amsterdam:20270403T144500
 DURATION:PT2H
 SUMMARY:BV Exercitia '73 MSE-1 - BV Groningen MSE-2
 DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 507130
+LOCATION:Sporthal Groote Veen\, Boomgaard 7\, 9761TM EELDE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-507070@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T171500
+DURATION:PT2H
+SUMMARY:BV Exercitia '73 MSE-1 - Bedum Blues MSE-1*
+DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 507070
 LOCATION:Sporthal Groote Veen\, Boomgaard 7\, 9761TM EELDE
 STATUS:CONFIRMED
 END:VEVENT
