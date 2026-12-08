@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Basketball Agenda//NL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Onze Gezellen X12-2
+X-WR-CALNAME:Onze Gezellen X12-2*
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -12,7 +12,7 @@ UID:foys-match-493671@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260912T103000
 DURATION:PT2H
-SUMMARY:BS Leiden X12-3 75 - 22 Onze Gezellen X12-2
+SUMMARY:BS Leiden X12-3 75 - 22 Onze Gezellen X12-2*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 75 - 22\nFOYS wedstrijd-ID: 493671
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
@@ -22,7 +22,7 @@ UID:foys-match-493682@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260926T141500
 DURATION:PT2H
-SUMMARY:VBC Akrides X12-1 53 - 20 Onze Gezellen X12-2
+SUMMARY:VBC Akrides X12-1 53 - 20 Onze Gezellen X12-2*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 53 - 20\nFOYS wedstrijd-ID: 493682
 LOCATION:Sporthal IJmuiden-Oost\, Tiberiusplein 6\, 1971HN IJMUIDEN
 STATUS:CONFIRMED
@@ -32,7 +32,7 @@ UID:foys-match-493689@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261004T153000
 DURATION:PT2H
-SUMMARY:Onze Gezellen X12-2 11 - 62 BV Oegstgeest X12-1
+SUMMARY:Onze Gezellen X12-2* 11 - 62 BV Oegstgeest X12-1
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 11 - 62\nFOYS wedstrijd-ID: 493689
 LOCATION:Onze Gezellen Sporthal\, Van der Aartweg 2\, 2026ZL HAARLEM
 STATUS:CONFIRMED
@@ -42,7 +42,7 @@ UID:foys-match-493699@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261031T143000
 DURATION:PT2H
-SUMMARY:Onze Gezellen X12-2 8 - 60 BV Alphia X12-1
+SUMMARY:Onze Gezellen X12-2* 8 - 60 BV Alphia X12-1
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 8 - 60\nFOYS wedstrijd-ID: 493699
 LOCATION:Onze Gezellen Sporthal\, Van der Aartweg 2\, 2026ZL HAARLEM
 STATUS:CONFIRMED
@@ -52,7 +52,7 @@ UID:foys-match-493704@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261108T123000
 DURATION:PT2H
-SUMMARY:BV Leiderdorp X12-1 55 - 5 Onze Gezellen X12-2
+SUMMARY:BV Leiderdorp X12-1 55 - 5 Onze Gezellen X12-2*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 55 - 5\nFOYS wedstrijd-ID: 493704
 LOCATION:De Bloemerd\, De Bloemerd 1 a\, 2353BZ LEIDERDORP
 STATUS:CONFIRMED
@@ -62,7 +62,7 @@ UID:foys-match-493709@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261114T143000
 DURATION:PT2H
-SUMMARY:Onze Gezellen X12-2 7 - 58 GBI van Dijk Grasshoppers X12-1
+SUMMARY:Onze Gezellen X12-2* 7 - 58 GBI van Dijk Grasshoppers X12-1
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 7 - 58\nFOYS wedstrijd-ID: 493709
 LOCATION:Onze Gezellen Sporthal\, Van der Aartweg 2\, 2026ZL HAARLEM
 STATUS:CONFIRMED
@@ -72,7 +72,7 @@ UID:foys-match-493715@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261121T110000
 DURATION:PT2H
-SUMMARY:BV Hoofddorp X12-2 60 - 16 Onze Gezellen X12-2
+SUMMARY:BV Hoofddorp X12-2 60 - 16 Onze Gezellen X12-2*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 60 - 16\nFOYS wedstrijd-ID: 493715
 LOCATION:Sportcomplex Koning Willem-Alexander\, Bennebroekerweg 800\, 2134AB HOOFDDORP
 STATUS:CONFIRMED
@@ -82,8 +82,8 @@ UID:foys-match-493720@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261128T100000
 DURATION:PT2H
-SUMMARY:Hot Pepper Heat X12-1 - Onze Gezellen X12-2
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 493720
+SUMMARY:Hot Pepper Heat X12-1 20 - 0 Onze Gezellen X12-2*
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 20 - 0\nFOYS wedstrijd-ID: 493720
 LOCATION:Dorpshuis Zwanenburg Halfweg\, Dennenlaan 133 A\, 1161CN ZWANENBURG
 STATUS:CONFIRMED
 END:VEVENT
@@ -92,7 +92,7 @@ UID:foys-match-493725@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T121500
 DURATION:PT2H
-SUMMARY:Onze Gezellen X12-2 - GBI van Dijk Grasshoppers V12-1
+SUMMARY:Onze Gezellen X12-2* - GBI van Dijk Grasshoppers V12-1
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 493725
 LOCATION:Onze Gezellen Sporthal\, Van der Aartweg 2\, 2026ZL HAARLEM
 STATUS:CONFIRMED
