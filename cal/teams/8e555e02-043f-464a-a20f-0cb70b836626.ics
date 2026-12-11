@@ -157,4 +157,14 @@ DESCRIPTION:Mannen Senioren Landelijk - Promotiedivisie\nStatus: Planned\nFOYS w
 LOCATION:De Roodloop\, Roodloop 6\, 5081XZ HILVARENBEEK
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536581@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261217T200000
+DURATION:PT2H
+SUMMARY:Basketbal Academie Limburg MSE-1 - BC Triple ThreaT MSE-1
+DESCRIPTION:Mannen Senioren (Basketball Cup) - 1/8 finales\nStatus: Planned\nFOYS wedstrijd-ID: 536581
+LOCATION:Boshoven\, Vrakkerveld 2\, 6002AZ WEERT
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

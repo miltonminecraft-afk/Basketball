@@ -178,6 +178,16 @@ LOCATION:De Hooiberg\, Hooiberglaan\, 8121RK OLST
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-500110@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261212T101500
+DURATION:PT2H
+SUMMARY:AFGELAST: Quintas M16-1 - Sparta Nijkerk M16-2
+DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Cancelled\nFOYS wedstrijd-ID: 500110
+LOCATION:De Hege Fonnen\, Betelgeuze 2\, 8531MV LEMMER
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-512567@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270109T121500
@@ -244,16 +254,6 @@ DTSTART;TZID=Europe/Amsterdam:20270220T121500
 DURATION:PT2H
 SUMMARY:Quintas MSE-1 - B.V. Isala MSE-2*
 DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510433
-LOCATION:De Hege Fonnen\, Betelgeuze 2\, 8531MV LEMMER
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-500110@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270227T101500
-DURATION:PT2H
-SUMMARY:Quintas M16-1 - Sparta Nijkerk M16-2
-DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 500110
 LOCATION:De Hege Fonnen\, Betelgeuze 2\, 8531MV LEMMER
 STATUS:CONFIRMED
 END:VEVENT

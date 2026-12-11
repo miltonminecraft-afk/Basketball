@@ -157,4 +157,14 @@ DESCRIPTION:Mannen U16 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-I
 LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536422@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261219T183000
+DURATION:PT2H
+SUMMARY:BC Triple ThreaT M16-1 - Celeritas-Donar M16-1
+DESCRIPTION:Mannen U16 (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 536422
+LOCATION:Spaarnehal\, Fie Carelsenplein 1\, 2036AM HAARLEM
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

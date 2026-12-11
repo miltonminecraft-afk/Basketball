@@ -117,4 +117,14 @@ DESCRIPTION:Mannen U22 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Plann
 LOCATION:Erasmushal\, Erasmusplein 56\, 3132EL VLAARDINGEN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536427@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261220T121500
+DURATION:PT2H
+SUMMARY:NRG Basketball M22-1 - BC APOLLO Amsterdam M22-1
+DESCRIPTION:Mannen U22 (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 536427
+LOCATION:Erasmushal\, Erasmusplein 56\, 3132EL VLAARDINGEN
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

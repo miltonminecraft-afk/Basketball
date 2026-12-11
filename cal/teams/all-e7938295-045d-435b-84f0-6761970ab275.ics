@@ -1428,6 +1428,16 @@ LOCATION:De Driesprong\, Marijkesingel 20\, 2991BK BARENDRECHT
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-536418@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261219T153000
+DURATION:PT2H
+SUMMARY:Lokomotief V18-1 - Landstede Hammers V18-1
+DESCRIPTION:Vrouwen U18 (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 536418
+LOCATION:De Altis\, De Bruyn Kopsstraat 1\, 2288EC RIJSWIJK ZH
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-516449@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261219T200000
@@ -1438,6 +1448,16 @@ LOCATION:Topsportcentrum\, Van Zandvlietplein 20\, 3077AA ROTTERDAM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-527869@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261220T170000
+DURATION:PT2H
+SUMMARY:Orange Lions Academy VSE-1 - Comfective Hammers VSE-1
+DESCRIPTION:Vrouwen Senioren (Basketball Cup) - 1/8 finales\nStatus: Planned\nFOYS wedstrijd-ID: 527869
+LOCATION:Sporthallen Zuid\, Burgerweeshuispad 54\, 1076EP AMSTERDAM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-516454@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261227T140000
@@ -1445,6 +1465,16 @@ DURATION:PT2H
 SUMMARY:Landstede Hammers MSE-1 - AB InBev Leuven Bears MSE-6
 DESCRIPTION:Mannen Senioren Landelijk - BNXT League\nStatus: Planned\nFOYS wedstrijd-ID: 516454
 LOCATION:Topsporthal Landstede\, Hogeland 10\, 8024AZ ZWOLLE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536443@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270106T203000
+DURATION:PT2H
+SUMMARY:MBCA A'veen MSE-1 - Landstede Hammers MSE-1
+DESCRIPTION:Mannen Senioren (Basketball Cup) - 1/8 finales\nStatus: Planned\nFOYS wedstrijd-ID: 536443
+LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

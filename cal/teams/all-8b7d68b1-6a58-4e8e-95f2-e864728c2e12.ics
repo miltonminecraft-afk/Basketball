@@ -3608,6 +3608,16 @@ LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-536431@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261219T130000
+DURATION:PT2H
+SUMMARY:Lokomotief M19-2 - MBCA A'veen M19-2
+DESCRIPTION:Mannen U19 (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 536431
+LOCATION:De Altis\, De Bruyn Kopsstraat 1\, 2288EC RIJSWIJK ZH
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-499240@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261219T144000
@@ -3634,6 +3644,36 @@ DTSTART;TZID=Europe/Amsterdam:20261219T144500
 DURATION:PT2H
 SUMMARY:MBCA A'veen M18-2 - Almere Pioneers M18-2*
 DESCRIPTION:Mannen U18 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 501468
+LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536423@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261219T160000
+DURATION:PT2H
+SUMMARY:Basketball Academy Utrecht M16-1 M16-1 - MBCA A'veen M16-1
+DESCRIPTION:Mannen U16 (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 536423
+LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536443@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270106T203000
+DURATION:PT2H
+SUMMARY:MBCA A'veen MSE-1 - Landstede Hammers MSE-1
+DESCRIPTION:Mannen Senioren (Basketball Cup) - 1/8 finales\nStatus: Planned\nFOYS wedstrijd-ID: 536443
+LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536429@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270108T200000
+DURATION:PT2H
+SUMMARY:MBCA A'veen M19-1 - Landslake Lions M19-1
+DESCRIPTION:Mannen U19 (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 536429
 LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
 END:VEVENT

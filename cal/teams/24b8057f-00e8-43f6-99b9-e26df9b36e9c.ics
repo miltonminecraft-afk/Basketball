@@ -138,6 +138,16 @@ LOCATION:Indoor Centrum\, Marktplein 11\, 1121 GL Landsmeer
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-536444@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20261216T210000
+DURATION:PT2H
+SUMMARY:Landslake Lions MSE-1 - BV Noordkop MSE-1
+DESCRIPTION:Mannen Senioren (Basketball Cup) - 1/8 finales\nStatus: Planned\nFOYS wedstrijd-ID: 536444
+LOCATION:Indoor Centrum\, Marktplein 11\, 1121 GL Landsmeer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-509401@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261219T170000
