@@ -1282,8 +1282,8 @@ UID:foys-match-494180@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261211T190000
 DURATION:PT2H
-SUMMARY:Amical V12-1 - Uitsmijters X12-4
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 494180
+SUMMARY:Amical V12-1 66 - 16 Uitsmijters X12-4
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 66 - 16\nFOYS wedstrijd-ID: 494180
 LOCATION:Diekmanhal\, J.J. van Deinselaan 22\, 7541BR ENSCHEDE
 STATUS:CONFIRMED
 END:VEVENT
@@ -1292,8 +1292,8 @@ UID:foys-match-494182@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261211T191500
 DURATION:PT2H
-SUMMARY:TONEGO '65 X12-1 - Uitsmijters X12-3
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 494182
+SUMMARY:TONEGO '65 X12-1 18 - 27 Uitsmijters X12-3
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: IncompleteMatch\nUitslag: 18 - 27\nFOYS wedstrijd-ID: 494182
 LOCATION:De Els\, Trompstraat 20\, 7482VX HAAKSBERGEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -1302,8 +1302,8 @@ UID:foys-match-505508@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261211T204500
 DURATION:PT2H
-SUMMARY:V.U.A.S. VSE-1 - Uitsmijters VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505508
+SUMMARY:V.U.A.S. VSE-1 45 - 53 Uitsmijters VSE-1
+DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Final\nUitslag: 45 - 53\nFOYS wedstrijd-ID: 505508
 LOCATION:Sporthal 't Dok\, Educalaan 3\, 8251GC DRONTEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -1415,216 +1415,6 @@ DURATION:PT2H
 SUMMARY:Uitsmijters MSE-1 - Zorg en Zekerheid MSE-1
 DESCRIPTION:Mannen Senioren (Basketball Cup) - 1/8 finales\nStatus: Planned\nFOYS wedstrijd-ID: 536441
 LOCATION:IISPA Topsporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505513@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270109T163000
-DURATION:PT2H
-SUMMARY:Jolly Jumpers VSE-3 - Uitsmijters VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505513
-LOCATION:Sportcomplex De Vlaskoel\, Sportlaan 4\, 7651LD TUBBERGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513966@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270109T190000
-DURATION:PT2H
-SUMMARY:LB-ZAC MSE-1 - Uitsmijters MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513966
-LOCATION:Topsporthal Landstede\, Hogeland 10\, 8024AZ ZWOLLE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505516@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270115T193000
-DURATION:PT2H
-SUMMARY:Uitsmijters VSE-1 - The Valley Bucketeers VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505516
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513973@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270116T150000
-DURATION:PT2H
-SUMMARY:Uitsmijters MSE-2 - Twente Buzzards MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513973
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513975@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270123T130000
-DURATION:PT2H
-SUMMARY:D.B.V. Arriba MSE-2 - Uitsmijters MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513975
-LOCATION:Sportcentrum UT\, De Hems 20\, 7522NL ENSCHEDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505524@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270129T193000
-DURATION:PT2H
-SUMMARY:Uitsmijters VSE-1 - Twente Buzzards VSE-2
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505524
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513980@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270130T150000
-DURATION:PT2H
-SUMMARY:Uitsmijters MSE-2 - Amical MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513980
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505528@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T140000
-DURATION:PT2H
-SUMMARY:Twente Buzzards VSE-3 - Uitsmijters VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505528
-LOCATION:Hasseler Es\, Henry Woodstraat 1\, 7558CM HENGELO OV
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513982@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T190000
-DURATION:PT2H
-SUMMARY:LB-ZAC MSE-1 - Uitsmijters MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513982
-LOCATION:Topsporthal Landstede\, Hogeland 10\, 8024AZ ZWOLLE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505532@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270212T193000
-DURATION:PT2H
-SUMMARY:Uitsmijters VSE-1 - Amical VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505532
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513987@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270213T150000
-DURATION:PT2H
-SUMMARY:Uitsmijters MSE-2 - Peatminers MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513987
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513992@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270306T210000
-DURATION:PT2H
-SUMMARY:Be Quick '28 MSE-1 - Uitsmijters MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513992
-LOCATION:Gerenlanden\, Munterkamp 75\, 8014DM ZWOLLE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505540@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270313T110000
-DURATION:PT2H
-SUMMARY:Kikkers VSE-1 - Uitsmijters VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505540
-LOCATION:'t Wooldrik\, 't Wooldrik 1\, 7621AH BORNE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-513994@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270313T150000
-DURATION:PT2H
-SUMMARY:Uitsmijters MSE-2 - B.V. Isala MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 513994
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-514001@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270320T150000
-DURATION:PT2H
-SUMMARY:Uitsmijters MSE-2 - Twente Buzzards MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 514001
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-516719@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270320T170000
-DURATION:PT2H
-SUMMARY:Uitsmijters VSE-1 - D.B.V. Arriba VSE-2
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 516719
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-514003@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270327T190000
-DURATION:PT2H
-SUMMARY:D.B.V. Arriba MSE-2 - Uitsmijters MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 514003
-LOCATION:Sportcentrum UT\, De Hems 20\, 7522NL ENSCHEDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505548@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270403T153000
-DURATION:PT2H
-SUMMARY:Red Giants VSE-1 - Uitsmijters VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505548
-LOCATION:Sporthal Ezinge\, Ezingerweg 58\, 7943AZ MEPPEL
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505554@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270409T193000
-DURATION:PT2H
-SUMMARY:Uitsmijters VSE-1 - V.U.A.S. VSE-1
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505554
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-514008@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270410T210000
-DURATION:PT2H
-SUMMARY:Be Quick '28 MSE-1 - Uitsmijters MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 514008
-LOCATION:Gerenlanden\, Munterkamp 75\, 8014DM ZWOLLE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-505467@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270430T171500
-DURATION:PT2H
-SUMMARY:Uitsmijters VSE-1 - Jolly Jumpers VSE-3
-DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505467
-LOCATION:IISPA Breedtesporthal\, Stadionlaan 60\, 7606JZ ALMELO
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

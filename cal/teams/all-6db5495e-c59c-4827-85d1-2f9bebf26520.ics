@@ -722,8 +722,8 @@ UID:foys-match-510926@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261211T190000
 DURATION:PT2H
-SUMMARY:SBA Sphinx MSE-2 - UNLIMITED MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510926
+SUMMARY:SBA Sphinx MSE-2 54 - 33 UNLIMITED MSE-1
+DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Final\nUitslag: 54 - 33\nFOYS wedstrijd-ID: 510926
 LOCATION:De Bongerd\, Bornsesteeg 2\, 6708PE WAGENINGEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -804,96 +804,6 @@ DTSTART;TZID=Europe/Amsterdam:20261219T110000
 DURATION:PT2H
 SUMMARY:UNLIMITED X14-1 - B.V. Batouwe X14-1
 DESCRIPTION:Status: Planned\nFOYS wedstrijd-ID: 536573
-LOCATION:De Helster\, Schubertstraat 1\, 6661AW Elst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510931@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270108T190000
-DURATION:PT2H
-SUMMARY:SBA Sphinx MSE-3 - UNLIMITED MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510931
-LOCATION:De Bongerd\, Bornsesteeg 2\, 6708PE WAGENINGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510945@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270124T143000
-DURATION:PT2H
-SUMMARY:UNLIMITED MSE-1 - Arnhem Eagles MSE-3
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510945
-LOCATION:De Helster\, Schubertstraat 1\, 6661AW Elst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510950@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270130T123000
-DURATION:PT2H
-SUMMARY:Trajanum MSE-4 - UNLIMITED MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510950
-LOCATION:Gymnasion Hal A\, Heyendaalseweg 141\, 6525AJ NIJMEGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510955@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270207T143000
-DURATION:PT2H
-SUMMARY:UNLIMITED MSE-1 - Pluto MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510955
-LOCATION:De Helster\, Schubertstraat 1\, 6661AW Elst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510965@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270307T143000
-DURATION:PT2H
-SUMMARY:UNLIMITED MSE-1 - Challenge MSE-3
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510965
-LOCATION:De Helster\, Schubertstraat 1\, 6661AW Elst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-512594@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270313T130000
-DURATION:PT2H
-SUMMARY:SV Twello MSE-1 - UNLIMITED MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 512594
-LOCATION:Sporthal Zuiderlaan\, Zuiderlaan 5\, 7391TZ TWELLO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510975@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270321T143000
-DURATION:PT2H
-SUMMARY:UNLIMITED MSE-1 - Joy-M MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510975
-LOCATION:De Helster\, Schubertstraat 1\, 6661AW Elst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510980@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270403T173000
-DURATION:PT2H
-SUMMARY:Basketiers '71 MSE-3 - UNLIMITED MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510980
-LOCATION:Heerenmaten\, Heerenmaten 8\, 6904GZ ZEVENAAR
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-510985@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270411T143000
-DURATION:PT2H
-SUMMARY:UNLIMITED MSE-1 - SBA Sphinx MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 510985
 LOCATION:De Helster\, Schubertstraat 1\, 6661AW Elst
 STATUS:CONFIRMED
 END:VEVENT
