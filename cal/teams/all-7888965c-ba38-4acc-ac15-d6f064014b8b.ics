@@ -4783,7 +4783,7 @@ DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T103000
 DURATION:PT2H
 SUMMARY:BS Leiden X10-4 - Forwodians X10-1
-DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 491249
+DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nFOYS wedstrijd-ID: 491249
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4792,8 +4792,8 @@ UID:foys-match-492037@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T103000
 DURATION:PT2H
-SUMMARY:HBV The Jumpers X10-1 - BS Leiden X10-3*
-DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 492037
+SUMMARY:HBV The Jumpers X10-1 28 - 31 BS Leiden X10-3*
+DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 28 - 31\nFOYS wedstrijd-ID: 492037
 LOCATION:'t Zandje\, Schimmelweg 202\, 2524XK 'S-GRAVENHAGE
 STATUS:CONFIRMED
 END:VEVENT
@@ -4802,8 +4802,8 @@ UID:foys-match-493226@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T103000
 DURATION:PT2H
-SUMMARY:BS Leiden X12-2 - Flashing Heiloo X12-1
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 493226
+SUMMARY:BS Leiden X12-2 55 - 55 Flashing Heiloo X12-1
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 55 - 55\nFOYS wedstrijd-ID: 493226
 LOCATION:sportzaal Kikkerpolder\, Oegstgeesterweg 4 a\, 2334BZ LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4812,8 +4812,8 @@ UID:foys-match-494851@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T103000
 DURATION:PT2H
-SUMMARY:BS Leiden X12-5 - GBI van Dijk Grasshoppers X12-3
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 494851
+SUMMARY:BS Leiden X12-5 71 - 21 GBI van Dijk Grasshoppers X12-3
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nUitslag: 71 - 21\nFOYS wedstrijd-ID: 494851
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4822,8 +4822,8 @@ UID:foys-match-493724@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T110000
 DURATION:PT2H
-SUMMARY:BV Hoofddorp X12-2 - BS Leiden X12-3
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 493724
+SUMMARY:BV Hoofddorp X12-2 38 - 55 BS Leiden X12-3
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 38 - 55\nFOYS wedstrijd-ID: 493724
 LOCATION:Sportcomplex Koning Willem-Alexander\, Bennebroekerweg 800\, 2134AB HOOFDDORP
 STATUS:CONFIRMED
 END:VEVENT
@@ -4832,8 +4832,8 @@ UID:foys-match-498760@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T120000
 DURATION:PT2H
-SUMMARY:Green Eagles M16-1 - BS Leiden M16-3
-DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 498760
+SUMMARY:Green Eagles M16-1 72 - 65 BS Leiden M16-3
+DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Final\nUitslag: 72 - 65\nFOYS wedstrijd-ID: 498760
 LOCATION:Wethouder Smithal\, Westeinde 96\, 3146BZ MAASSLUIS
 STATUS:CONFIRMED
 END:VEVENT
@@ -4842,8 +4842,8 @@ UID:foys-match-493984@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T123000
 DURATION:PT2H
-SUMMARY:BS Leiden V16-1 - BC Shooters V16-1
-DESCRIPTION:Vrouwen U16 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 493984
+SUMMARY:BS Leiden V16-1 45 - 83 BC Shooters V16-1
+DESCRIPTION:Vrouwen U16 Landelijk - Eredivisie\nStatus: Final\nUitslag: 45 - 83\nFOYS wedstrijd-ID: 493984
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4852,8 +4852,8 @@ UID:foys-match-494524@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T123000
 DURATION:PT2H
-SUMMARY:BS Leiden X12-4 - BV Aalsmeer X12-1
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 494524
+SUMMARY:BS Leiden X12-4 39 - 29 BV Aalsmeer X12-1
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 39 - 29\nFOYS wedstrijd-ID: 494524
 LOCATION:sportzaal Kikkerpolder\, Oegstgeesterweg 4 a\, 2334BZ LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4862,8 +4862,8 @@ UID:foys-match-496296@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T123000
 DURATION:PT2H
-SUMMARY:BS Leiden X14-2 - DAS X14-1
-DESCRIPTION:Gemengd U14 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 496296
+SUMMARY:BS Leiden X14-2 26 - 74 DAS X14-1
+DESCRIPTION:Gemengd U14 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 26 - 74\nFOYS wedstrijd-ID: 496296
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4872,8 +4872,8 @@ UID:foys-match-492069@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T134500
 DURATION:PT2H
-SUMMARY:Onze Gezellen X10-1 - BS Leiden X10-1
-DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 492069
+SUMMARY:Onze Gezellen X10-1 12 - 62 BS Leiden X10-1
+DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 12 - 62\nFOYS wedstrijd-ID: 492069
 LOCATION:Onze Gezellen Sporthal\, Van der Aartweg 2\, 2026ZL HAARLEM
 STATUS:CONFIRMED
 END:VEVENT
@@ -4882,8 +4882,8 @@ UID:foys-match-497904@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T141500
 DURATION:PT2H
-SUMMARY:Bouncers Basketball X14-2* - BS Leiden X14-5
-DESCRIPTION:Gemengd U14 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 497904
+SUMMARY:Bouncers Basketball X14-2* 118 - 52 BS Leiden X14-5
+DESCRIPTION:Gemengd U14 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 118 - 52\nFOYS wedstrijd-ID: 497904
 LOCATION:De Duikelaar\, Zuidplaslaan 550\, 2743CT WADDINXVEEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4892,8 +4892,8 @@ UID:foys-match-493112@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T143000
 DURATION:PT2H
-SUMMARY:BS Leiden X12-1 - BV Amsterdam X12-1
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 493112
+SUMMARY:BS Leiden X12-1 29 - 66 BV Amsterdam X12-1
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Final\nUitslag: 29 - 66\nFOYS wedstrijd-ID: 493112
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4902,8 +4902,8 @@ UID:foys-match-504111@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T143000
 DURATION:PT2H
-SUMMARY:BS Leiden V18-1* - MBCA A'veen V18-1
-DESCRIPTION:Vrouwen U18 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 504111
+SUMMARY:BS Leiden V18-1* 88 - 44 MBCA A'veen V18-1
+DESCRIPTION:Vrouwen U18 Landelijk - Eredivisie\nStatus: Final\nUitslag: 88 - 44\nFOYS wedstrijd-ID: 504111
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4912,8 +4912,8 @@ UID:foys-match-495364@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T153000
 DURATION:PT2H
-SUMMARY:Rotterdam Basketbal M16-1 - Zorg en Zekerheid M16-1
-DESCRIPTION:Mannen U16 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 495364
+SUMMARY:Rotterdam Basketbal M16-1 68 - 67 Zorg en Zekerheid M16-1
+DESCRIPTION:Mannen U16 Landelijk - Eredivisie\nStatus: Final\nUitslag: 68 - 67\nFOYS wedstrijd-ID: 495364
 LOCATION:Alexanderhal\, Sjanghailaan 275\, 3066SJ ROTTERDAM
 STATUS:CONFIRMED
 END:VEVENT
@@ -4922,8 +4922,8 @@ UID:foys-match-492713@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T154500
 DURATION:PT2H
-SUMMARY:CBV Binnenland V14-1 - BS Leiden V14-1
-DESCRIPTION:Vrouwen U14 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 492713
+SUMMARY:CBV Binnenland V14-1 65 - 63 BS Leiden V14-1
+DESCRIPTION:Vrouwen U14 Landelijk - Eredivisie\nStatus: Final\nUitslag: 65 - 63\nFOYS wedstrijd-ID: 492713
 LOCATION:De Driesprong\, Marijkesingel 20\, 2991BK BARENDRECHT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4932,8 +4932,8 @@ UID:foys-match-496078@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T160000
 DURATION:PT2H
-SUMMARY:BV Noordkop X14-1 - BS Leiden X14-1
-DESCRIPTION:Gemengd U14 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 496078
+SUMMARY:BV Noordkop X14-1 59 - 44 BS Leiden X14-1
+DESCRIPTION:Gemengd U14 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Final\nUitslag: 59 - 44\nFOYS wedstrijd-ID: 496078
 LOCATION:Sportcentrum Quelderduijn\, Schootenweg 2\, 1785LV DEN HELDER
 STATUS:CONFIRMED
 END:VEVENT
@@ -4942,8 +4942,8 @@ UID:foys-match-493110@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T163000
 DURATION:PT2H
-SUMMARY:Lokomotief X12-1 - BS Leiden V12-1
-DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 493110
+SUMMARY:Lokomotief X12-1 36 - 53 BS Leiden V12-1
+DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 2e divisie\nStatus: Final\nUitslag: 36 - 53\nFOYS wedstrijd-ID: 493110
 LOCATION:De Altis\, De Bruyn Kopsstraat 1\, 2288EC RIJSWIJK ZH
 STATUS:CONFIRMED
 END:VEVENT
@@ -4952,8 +4952,8 @@ UID:foys-match-501312@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T163000
 DURATION:PT2H
-SUMMARY:HBV The Jumpers M18-2 - BS Leiden M18-1
-DESCRIPTION:Mannen U18 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 501312
+SUMMARY:HBV The Jumpers M18-2 84 - 78 BS Leiden M18-1
+DESCRIPTION:Mannen U18 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 84 - 78\nFOYS wedstrijd-ID: 501312
 LOCATION:'t Zandje\, Schimmelweg 202\, 2524XK 'S-GRAVENHAGE
 STATUS:CONFIRMED
 END:VEVENT
@@ -4962,8 +4962,8 @@ UID:foys-match-506213@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T163000
 DURATION:PT2H
-SUMMARY:BS Leiden M19-2 - High Five M19-1
-DESCRIPTION:Mannen U19 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 506213
+SUMMARY:BS Leiden M19-2 86 - 109 High Five M19-1
+DESCRIPTION:Mannen U19 Landelijk - 1e divisie\nStatus: Final\nUitslag: 86 - 109\nFOYS wedstrijd-ID: 506213
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4972,8 +4972,8 @@ UID:foys-match-507790@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T163000
 DURATION:PT2H
-SUMMARY:BS Leiden MSE-4 - VBC Akrides MSE-3*
-DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 507790
+SUMMARY:BS Leiden MSE-4 56 - 35 VBC Akrides MSE-3*
+DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Final\nUitslag: 56 - 35\nFOYS wedstrijd-ID: 507790
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -4982,8 +4982,8 @@ UID:foys-match-498298@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T164500
 DURATION:PT2H
-SUMMARY:GBI van Dijk Grasshoppers V16-3 - BS Leiden V16-2
-DESCRIPTION:Vrouwen U16 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 498298
+SUMMARY:GBI van Dijk Grasshoppers V16-3 41 - 67 BS Leiden V16-2
+DESCRIPTION:Vrouwen U16 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final\nUitslag: 41 - 67\nFOYS wedstrijd-ID: 498298
 LOCATION:Cleyn Duin\, Stadhoudersdreef 1\, 2224BN KATWIJK ZH
 STATUS:CONFIRMED
 END:VEVENT
@@ -4992,8 +4992,8 @@ UID:foys-match-503871@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T183000
 DURATION:PT2H
-SUMMARY:BS Leiden VSE-2 - BC Utrecht Cangeroes VSE-2
-DESCRIPTION:Vrouwen Senioren Regionaal - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 503871
+SUMMARY:BS Leiden VSE-2 57 - 62 BC Utrecht Cangeroes VSE-2
+DESCRIPTION:Vrouwen Senioren Regionaal - 2e divisie\nStatus: Final\nUitslag: 57 - 62\nFOYS wedstrijd-ID: 503871
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -5002,8 +5002,8 @@ UID:foys-match-509275@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T193000
 DURATION:PT2H
-SUMMARY:Attacus MSE-1 - Zorg en Zekerheid MSE-2
-DESCRIPTION:Mannen Senioren Landelijk - Promotiedivisie\nStatus: Planned\nFOYS wedstrijd-ID: 509275
+SUMMARY:Attacus MSE-1 101 - 92 Zorg en Zekerheid MSE-2
+DESCRIPTION:Mannen Senioren Landelijk - Promotiedivisie\nStatus: Final\nUitslag: 101 - 92\nFOYS wedstrijd-ID: 509275
 LOCATION:Zwijsen\, Pr W Alexander Sportprk 15\, 5461XL VEGHEL
 STATUS:CONFIRMED
 END:VEVENT
