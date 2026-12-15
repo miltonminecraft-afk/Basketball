@@ -1543,7 +1543,7 @@ DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T173000
 DURATION:PT2H
 SUMMARY:Basketiers '71 MSE-2 41 - 15 B.V. Batouwe MSE-1
-DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: IncompleteMatch\nUitslag: 41 - 15\nFOYS wedstrijd-ID: 509080
+DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Final\nUitslag: 41 - 15\nFOYS wedstrijd-ID: 509080
 LOCATION:Heerenmaten\, Heerenmaten 8\, 6904GZ ZEVENAAR
 STATUS:CONFIRMED
 END:VEVENT
@@ -1583,7 +1583,7 @@ DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261213T124500
 DURATION:PT2H
 SUMMARY:Gennep Cougars M16-2 30 - 10 B.V. Batouwe M16-3
-DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Planned\nUitslag: 30 - 10\nFOYS wedstrijd-ID: 500431
+DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Final\nUitslag: 30 - 10\nFOYS wedstrijd-ID: 500431
 LOCATION:Pica Mare 2\, Picardie 34\, 6591JE GENNEP
 STATUS:CONFIRMED
 END:VEVENT
