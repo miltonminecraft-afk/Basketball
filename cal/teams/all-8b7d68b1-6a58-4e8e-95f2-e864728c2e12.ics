@@ -602,7 +602,7 @@ UID:foys-match-493459@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20260920T103000
 DURATION:PT2H
-SUMMARY:MBCA A'veen X12-3 34 - 25 O.S.M. '75 X12-1
+SUMMARY:MBCA A'veen X12-3 34 - 25 O.S.M. '75 X12-1*
 DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final\nUitslag: 34 - 25\nFOYS wedstrijd-ID: 493459
 LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
@@ -3628,16 +3628,6 @@ LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-495379@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20261219T144500
-DURATION:PT2H
-SUMMARY:MBCA A'veen M16-2 - Northside Ballers Amsterdam M16-1
-DESCRIPTION:Mannen U16 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 495379
-LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-501468@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261219T144500
@@ -3674,6 +3664,16 @@ DTSTART;TZID=Europe/Amsterdam:20270108T200000
 DURATION:PT2H
 SUMMARY:MBCA A'veen M19-1 - Landslake Lions M19-1
 DESCRIPTION:Mannen U19 (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 536429
+LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-495379@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270416T184500
+DURATION:PT2H
+SUMMARY:MBCA A'veen M16-2 - Northside Ballers Amsterdam M16-1
+DESCRIPTION:Mannen U16 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 495379
 LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
 END:VEVENT
