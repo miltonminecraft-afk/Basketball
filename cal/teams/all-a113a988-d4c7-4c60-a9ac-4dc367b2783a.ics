@@ -238,16 +238,6 @@ LOCATION:Vliegende Vaart\, Vliegende Vaart 2\, 4537DH TERNEUZEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-509181@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20261211T204500
-DURATION:PT2H
-SUMMARY:Mevo '80 MSE-1 20 - 0 CBV Binnenland MSE-3*
-DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Final\nUitslag: 20 - 0\nFOYS wedstrijd-ID: 509181
-LOCATION:Sporthal Laco\, Lange Blokweg 27 A\, 4301 NW Zierikzee
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-509190@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261211T210000
@@ -284,6 +274,16 @@ DTSTART;TZID=Europe/Amsterdam:20261218T204500
 DURATION:PT2H
 SUMMARY:Mevo '80 MSE-1 44 - 74 BV Voorne MSE-1
 DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Final\nUitslag: 44 - 74\nFOYS wedstrijd-ID: 509151
+LOCATION:Sporthal Laco\, Lange Blokweg 27 A\, 4301 NW Zierikzee
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-509181@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270120T200000
+DURATION:PT2H
+SUMMARY:Mevo '80 MSE-1 - CBV Binnenland MSE-3
+DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 509181
 LOCATION:Sporthal Laco\, Lange Blokweg 27 A\, 4301 NW Zierikzee
 STATUS:CONFIRMED
 END:VEVENT
