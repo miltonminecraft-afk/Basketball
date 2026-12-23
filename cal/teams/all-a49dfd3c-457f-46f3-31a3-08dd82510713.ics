@@ -308,16 +308,6 @@ LOCATION:Sportcentrum De Kooi\, Sportlaan 3\, 6681CD BEMMEL
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-540768@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270109T135500
-DURATION:PT2H
-SUMMARY:Green Wolves X14-1 - Valley Vultures X14-1
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540768
-LOCATION:De Dumpel\, Gruttostraat 14\, 6883CN VELP GLD
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-543798@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270109T140000
@@ -485,6 +475,16 @@ DURATION:PT2H
 SUMMARY:Arnhem Eagles X14-3* - Green Wolves X14-1
 DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540789
 LOCATION:MFC de Omnibus\, Pallas Atheneplein 2\, 6846XA ARNHEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-540768@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270327T115500
+DURATION:PT2H
+SUMMARY:Green Wolves X14-1 - Valley Vultures X14-1
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540768
+LOCATION:De Dumpel\, Gruttostraat 14\, 6883CN VELP GLD
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

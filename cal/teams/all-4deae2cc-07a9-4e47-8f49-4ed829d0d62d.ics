@@ -998,16 +998,6 @@ LOCATION:De Coevering\, Winkelcentrum Coevering 32\, 5665GA GELDROP
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-540594@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270124T131000
-DURATION:PT2H
-SUMMARY:BC Heeze X14-1 - E.B.C.G. X14-2
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540594
-LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-537120@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270131T101000
@@ -1024,6 +1014,16 @@ DTSTART;TZID=Europe/Amsterdam:20270131T114000
 DURATION:PT2H
 SUMMARY:BC Heeze X10-1 - Jumping Giants X10-1
 DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537090
+LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-540594@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270131T131000
+DURATION:PT2H
+SUMMARY:BC Heeze X14-1 - E.B.C.G. X14-2
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540594
 LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
 STATUS:CONFIRMED
 END:VEVENT

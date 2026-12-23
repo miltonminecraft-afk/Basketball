@@ -188,6 +188,16 @@ LOCATION:De Zandzee\, Struikheiweg 14\, 1406TK BUSSUM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-547935@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T123000
+DURATION:PT2H
+SUMMARY:Landslake Lions M22-1 - BS Leiden M22-1
+DESCRIPTION:Mannen U22 (Basketball Cup) - Halve finales\nStatus: Planned\nFOYS wedstrijd-ID: 547935
+LOCATION:Indoor Centrum\, Marktplein 11\, 1121 GL Landsmeer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-547435@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270212T201500

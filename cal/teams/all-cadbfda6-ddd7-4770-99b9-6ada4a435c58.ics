@@ -1958,12 +1958,12 @@ LOCATION:De Hullen\, Ceintuurbaan Zuid 6\, 9301HX RODEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-542089@basketball-agenda
+UID:foys-match-547996@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270206T180000
 DURATION:PT2H
-SUMMARY:Risne Stars X14-2 - Assist X14-1
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542089
+SUMMARY:Risne Stars X14-1* - Assist X14-1
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547996
 LOCATION:Reggehal\, Nieuwlandsweg 1\, 7461VP RIJSSEN
 STATUS:CONFIRMED
 END:VEVENT
@@ -2618,22 +2618,22 @@ LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-542106@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270410T093000
-DURATION:PT2H
-SUMMARY:Assist X14-1 - Risne Stars X14-2
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542106
-LOCATION:De Spreng\, Vredeveldseweg 57\, 9404CC ASSEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-547858@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270410T093000
 DURATION:PT2H
 SUMMARY:Assist X10-1 - H.S.V. Basketball X10-1
 DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547858
+LOCATION:De Spreng\, Vredeveldseweg 57\, 9404CC ASSEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-548002@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T093000
+DURATION:PT2H
+SUMMARY:Assist X14-1 - Risne Stars X14-1*
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 548002
 LOCATION:De Spreng\, Vredeveldseweg 57\, 9404CC ASSEN
 STATUS:CONFIRMED
 END:VEVENT

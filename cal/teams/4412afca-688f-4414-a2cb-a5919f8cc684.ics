@@ -188,6 +188,16 @@ LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-547934@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270131T153000
+DURATION:PT2H
+SUMMARY:Lokomotief M19-2 - Basketball Academy Utrecht M19-1 M19-1
+DESCRIPTION:Mannen U19 (Basketball Cup) - Halve finales\nStatus: Planned\nFOYS wedstrijd-ID: 547934
+LOCATION:De Altis\, De Bruyn Kopsstraat 1\, 2288EC RIJSWIJK ZH
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-547732@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270207T150000

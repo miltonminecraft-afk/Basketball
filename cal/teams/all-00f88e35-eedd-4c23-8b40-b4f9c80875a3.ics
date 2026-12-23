@@ -1318,16 +1318,6 @@ LOCATION:Den Ekkerman\, Wal 150\, 5501HP VELDHOVEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-540594@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270124T131000
-DURATION:PT2H
-SUMMARY:BC Heeze X14-1 - E.B.C.G. X14-2
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540594
-LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-545864@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270124T180000
@@ -1345,6 +1335,16 @@ DURATION:PT2H
 SUMMARY:E.B.C.G. MSE-1 - Springfield '75 MSE-1
 DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 508719
 LOCATION:De Coevering\, Winkelcentrum Coevering 32\, 5665GA GELDROP
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-540594@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270131T131000
+DURATION:PT2H
+SUMMARY:BC Heeze X14-1 - E.B.C.G. X14-2
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540594
+LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
