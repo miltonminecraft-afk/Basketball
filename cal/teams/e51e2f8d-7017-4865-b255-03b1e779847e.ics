@@ -107,4 +107,104 @@ DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Fina
 LOCATION:De Wetteling\, Zuidsingel 2\, 5802EG VENRAY
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539143@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270110T114500
+DURATION:PT2H
+SUMMARY:BC Heeze X12-1 - BC Kimbria X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539143
+LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539148@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T110000
+DURATION:PT2H
+SUMMARY:Valkenswaard Falcons X12-1 - BC Heeze X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539148
+LOCATION:De Wedert\, Past. Heerkensdreef 29\, 5552BG VALKENSWAARD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539147@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270214T130000
+DURATION:PT2H
+SUMMARY:Dunatos X12-1 - BC Heeze X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539147
+LOCATION:Marsana\, Molenveldweg 4\, 6231RX MEERSSEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539151@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270221T114500
+DURATION:PT2H
+SUMMARY:BC Heeze X12-1 - Vido X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539151
+LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539155@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270228T114500
+DURATION:PT2H
+SUMMARY:BC Heeze X12-1 - Eindhoven Lumineers X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539155
+LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539159@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270307T113000
+DURATION:PT2H
+SUMMARY:BC Kimbria X12-2 - BC Heeze X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539159
+LOCATION:Geusselt\, Olympiaweg 68\, 6225XX MAASTRICHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539162@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270314T114500
+DURATION:PT2H
+SUMMARY:BC Heeze X12-1 - Valkenswaard Falcons X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539162
+LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539164@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270321T100000
+DURATION:PT2H
+SUMMARY:Eindhoven Lumineers X12-1 - BC Heeze X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539164
+LOCATION:Achtse Barrier\, Savoiepad 14\, 5627DX EINDHOVEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539166@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270404T114500
+DURATION:PT2H
+SUMMARY:BC Heeze X12-1 - Dunatos X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539166
+LOCATION:De Pompenmaker\, De Pompenmaker 4\, 5591NE HEEZE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539169@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270411T093000
+DURATION:PT2H
+SUMMARY:Vido X12-1 - BC Heeze X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539169
+LOCATION:Den Ekkerman\, Wal 150\, 5501HP VELDHOVEN
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -107,4 +107,104 @@ DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Fina
 LOCATION:'t Hoogkoor\, Koorstraat 1\, 5831GH BOXMEER
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538603@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T100000
+DURATION:PT2H
+SUMMARY:Wildcats X12-2 - Nimma Gemina X12-3
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538603
+LOCATION:De Horstacker\, Horstacker 1401\, 6546EK NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538607@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270117T093000
+DURATION:PT2H
+SUMMARY:Gennep Cougars X12-1 - Wildcats X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538607
+LOCATION:Pica Mare 2\, Picardie 34\, 6591JE GENNEP
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538615@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T100000
+DURATION:PT2H
+SUMMARY:Wildcats X12-2 - Akros X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538615
+LOCATION:De Horstacker\, Horstacker 1401\, 6546EK NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538611@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270220T100000
+DURATION:PT2H
+SUMMARY:Wildcats X12-2 - WYBA basketbalvereniging X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538611
+LOCATION:De Horstacker\, Horstacker 1401\, 6546EK NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538619@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270307T093000
+DURATION:PT2H
+SUMMARY:Nimma Gemina X12-3 - Wildcats X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538619
+LOCATION:Ark van Oost\, Cipresstraat 154\, 6523HR NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538622@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T114500
+DURATION:PT2H
+SUMMARY:Wildcats X12-2 - Jumpers '76 X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538622
+LOCATION:De Horstacker\, Horstacker 1401\, 6546EK NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538624@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T141500
+DURATION:PT2H
+SUMMARY:Akros X12-1 - Wildcats X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538624
+LOCATION:'t Hoogkoor\, Koorstraat 1\, 5831GH BOXMEER
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538626@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T100000
+DURATION:PT2H
+SUMMARY:Wildcats X12-2 - Gennep Cougars X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538626
+LOCATION:De Horstacker\, Horstacker 1401\, 6546EK NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538629@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270411T130000
+DURATION:PT2H
+SUMMARY:WYBA basketbalvereniging X12-2 - Wildcats X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538629
+LOCATION:Sportcentrum Arcus\, Campuslaan 4\, 6602HX WIJCHEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538608@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270418T120000
+DURATION:PT2H
+SUMMARY:Jumpers '76 X12-2 - Wildcats X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538608
+LOCATION:De Wetteling\, Zuidsingel 2\, 5802EG VENRAY
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

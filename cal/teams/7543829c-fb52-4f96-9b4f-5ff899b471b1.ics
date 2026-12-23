@@ -117,4 +117,104 @@ DESCRIPTION:Mannen U18 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final
 LOCATION:sportzaal Kikkerpolder\, Oegstgeesterweg 4 a\, 2334BZ LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547003@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270110T090000
+DURATION:PT2H
+SUMMARY:BV Oegstgeest M18-1 - BV Amsterdam M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547003
+LOCATION:Sporthal De Cuyl\, de Voscuyl 36\, 2341BJ OEGSTGEEST
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547005@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270117T130000
+DURATION:PT2H
+SUMMARY:Day 1 M18-1 - BV Oegstgeest M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547005
+LOCATION:Spaarnehal\, Fie Carelsenplein 1\, 2036AM HAARLEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547007@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270124T090000
+DURATION:PT2H
+SUMMARY:BV Oegstgeest M18-1 - Hot Pepper Heat M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547007
+LOCATION:Sporthal De Cuyl\, de Voscuyl 36\, 2341BJ OEGSTGEEST
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547011@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270207T150000
+DURATION:PT2H
+SUMMARY:BV Oegstgeest M18-1 - BV Hoofddorp M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547011
+LOCATION:Sporthal De Cuyl\, de Voscuyl 36\, 2341BJ OEGSTGEEST
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547015@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270214T110000
+DURATION:PT2H
+SUMMARY:BV Oegstgeest M18-1 - BC APOLLO Amsterdam M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547015
+LOCATION:Sporthal De Cuyl\, de Voscuyl 36\, 2341BJ OEGSTGEEST
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547016@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T173000
+DURATION:PT2H
+SUMMARY:BV Amsterdam M18-1 - BV Oegstgeest M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547016
+LOCATION:Van Hogendorphal\, Van Hogendorpstraat 921\, 1051CE AMSTERDAM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547021@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T100000
+DURATION:PT2H
+SUMMARY:Hot Pepper Heat M18-1 - BV Oegstgeest M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547021
+LOCATION:Dorpshuis Zwanenburg Halfweg\, Dennenlaan 133 A\, 1161CN ZWANENBURG
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547024@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270321T160000
+DURATION:PT2H
+SUMMARY:BC APOLLO Amsterdam M18-1 - BV Oegstgeest M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547024
+LOCATION:Apollohal\, Apollolaan 4\, 1077BA AMSTERDAM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547026@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T130000
+DURATION:PT2H
+SUMMARY:BV Oegstgeest M18-1 - Day 1 M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547026
+LOCATION:Sporthal De Cuyl\, de Voscuyl 36\, 2341BJ OEGSTGEEST
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-547030@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T170000
+DURATION:PT2H
+SUMMARY:BV Hoofddorp M18-1 - BV Oegstgeest M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 547030
+LOCATION:Sportcomplex Koning Willem-Alexander\, Bennebroekerweg 800\, 2134AB HOOFDDORP
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

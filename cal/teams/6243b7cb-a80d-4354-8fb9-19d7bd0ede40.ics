@@ -97,4 +97,104 @@ DESCRIPTION:Mannen U22 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final
 LOCATION:Sporthal De Lijster\, Lijstersingel 20\, 2902JD CAPELLE AAN DEN IJSSEL
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546419@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T124500
+DURATION:PT2H
+SUMMARY:Barons Breda Basketball M22-1* - Devel Heroes M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546419
+LOCATION:De Doelen\, Doelen 7\, 4813GP BREDA
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546421@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T153000
+DURATION:PT2H
+SUMMARY:Eastwood Tigers M22-1** - Devel Heroes M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546421
+LOCATION:Oosterheidehal\, Lodewijk Napoleonlaan 111\, 4904LH OOSTERHOUT NB
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546425@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T130000
+DURATION:PT2H
+SUMMARY:Devel Heroes M22-1 - River Trotters M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546425
+LOCATION:De Sophiahal\, Sophiapromenade 9\, 3344PL HENDRIK-IDO-AMBACHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546429@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T150000
+DURATION:PT2H
+SUMMARY:Devel Heroes M22-1 - BC Langstraat Shooters M22-2
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546429
+LOCATION:Develhal\, Parklaan 5\, 3335LM ZWIJNDRECHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546432@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270227T134500
+DURATION:PT2H
+SUMMARY:E.L.B.C. M22-1 - Devel Heroes M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546432
+LOCATION:Trivium\, Trivium 60\, 4873LP ETTEN-LEUR
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546435@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270305T193000
+DURATION:PT2H
+SUMMARY:Devel Heroes M22-1 - Barons Breda Basketball M22-1*
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546435
+LOCATION:De Sophiahal\, Sophiapromenade 9\, 3344PL HENDRIK-IDO-AMBACHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546441@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T150000
+DURATION:PT2H
+SUMMARY:Devel Heroes M22-1 - E.L.B.C. M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546441
+LOCATION:De Sophiahal\, Sophiapromenade 9\, 3344PL HENDRIK-IDO-AMBACHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546444@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T130000
+DURATION:PT2H
+SUMMARY:Devel Heroes M22-1 - Eastwood Tigers M22-1**
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546444
+LOCATION:Develhal\, Parklaan 5\, 3335LM ZWIJNDRECHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546446@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T160000
+DURATION:PT2H
+SUMMARY:BC Langstraat Shooters M22-2 - Devel Heroes M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546446
+LOCATION:De Slagen\, Waalwijk\, De Gaard 2\, 5146AW WAALWIJK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546437@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270424T171500
+DURATION:PT2H
+SUMMARY:River Trotters M22-1 - Devel Heroes M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546437
+LOCATION:De Wielewaal\, Cornelisweer 2\, 3371PH HARDINXVELD-GIESSENDAM
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

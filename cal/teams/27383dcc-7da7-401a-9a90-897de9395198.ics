@@ -87,4 +87,104 @@ DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final
 LOCATION:Triominos\, Eltensestraat 4\, 6922JB DUIVEN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544250@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T160000
+DURATION:PT2H
+SUMMARY:HBV Falcons M16-1 - Give and Go M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544250
+LOCATION:Valkenlaan\, Valkenlaan 1\, 7905AA HOOGEVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544251@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T180000
+DURATION:PT2H
+SUMMARY:Give and Go M16-1 - B.V. Isala M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544251
+LOCATION:Sporthal Stationsplein\, Landbouwstraat 1\, 7122VM AALTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544257@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270206T144500
+DURATION:PT2H
+SUMMARY:LB-ZAC M16-1 - Give and Go M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544257
+LOCATION:Topsporthal Landstede\, Hogeland 10\, 8024AZ ZWOLLE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544260@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270214T163000
+DURATION:PT2H
+SUMMARY:The Jugglers M16-1 - Give and Go M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544260
+LOCATION:Deppenbroek\, Rijnstraat 11\, 7523GD ENSCHEDE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544256@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270220T180000
+DURATION:PT2H
+SUMMARY:Give and Go M16-1 - EBV Mustangs M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544256
+LOCATION:Sporthal Stationsplein\, Landbouwstraat 1\, 7122VM AALTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544263@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T180000
+DURATION:PT2H
+SUMMARY:Give and Go M16-1 - HBV Falcons M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544263
+LOCATION:Sporthal Stationsplein\, Landbouwstraat 1\, 7122VM AALTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544266@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T121500
+DURATION:PT2H
+SUMMARY:EBV Mustangs M16-1 - Give and Go M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544266
+LOCATION:Angelslo\, Ubbekingecamp 3\, 7824EH EMMEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544269@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T180000
+DURATION:PT2H
+SUMMARY:Give and Go M16-1 - The Jugglers M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544269
+LOCATION:Sporthal Stationsplein\, Landbouwstraat 1\, 7122VM AALTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544274@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T141500
+DURATION:PT2H
+SUMMARY:B.V. Isala M16-1 - Give and Go M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544274
+LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544275@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T180000
+DURATION:PT2H
+SUMMARY:Give and Go M16-1 - LB-ZAC M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544275
+LOCATION:Sporthal Stationsplein\, Landbouwstraat 1\, 7122VM AALTEN
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

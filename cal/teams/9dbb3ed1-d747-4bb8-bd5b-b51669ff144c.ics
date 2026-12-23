@@ -87,4 +87,104 @@ DESCRIPTION:Mannen U18 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Final
 LOCATION:Alexanderhal\, Sjanghailaan 275\, 3066SJ ROTTERDAM
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545329@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T160000
+DURATION:PT2H
+SUMMARY:CBV Binnenland M18-2 - Klipperstars M18-1*
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545329
+LOCATION:De Driesprong\, Marijkesingel 20\, 2991BK BARENDRECHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545331@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T133000
+DURATION:PT2H
+SUMMARY:B.C. Virtus M18-1 - Klipperstars M18-1*
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545331
+LOCATION:De Crosser\, Raadhuislaan 19\, 4251VS WERKENDAM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545335@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T154500
+DURATION:PT2H
+SUMMARY:Klipperstars M18-1* - Rebound M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545335
+LOCATION:De Klipper\, Klipperstraat 20\, 2957EM NIEUW-LEKKERLAND
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545351@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T154500
+DURATION:PT2H
+SUMMARY:Klipperstars M18-1* - Devel Heroes M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545351
+LOCATION:De Klipper\, Klipperstraat 20\, 2957EM NIEUW-LEKKERLAND
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545342@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T170000
+DURATION:PT2H
+SUMMARY:Devel Heroes M18-1 - Klipperstars M18-1*
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545342
+LOCATION:De Sophiahal\, Sophiapromenade 9\, 3344PL HENDRIK-IDO-AMBACHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545339@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270227T154500
+DURATION:PT2H
+SUMMARY:Klipperstars M18-1* - Goba M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545339
+LOCATION:De Klipper\, Klipperstraat 20\, 2957EM NIEUW-LEKKERLAND
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545345@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T180000
+DURATION:PT2H
+SUMMARY:Klipperstars M18-1* - CBV Binnenland M18-2
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545345
+LOCATION:De Klipper\, Klipperstraat 20\, 2957EM NIEUW-LEKKERLAND
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545347@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T114500
+DURATION:PT2H
+SUMMARY:Rebound M18-1 - Klipperstars M18-1*
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545347
+LOCATION:De Schenkel\, Schenkeltje 7 b\, 3295KK 'S-GRAVENDEEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545354@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T154500
+DURATION:PT2H
+SUMMARY:Klipperstars M18-1* - B.C. Virtus M18-1
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545354
+LOCATION:De Klipper\, Klipperstraat 20\, 2957EM NIEUW-LEKKERLAND
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-545356@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T170000
+DURATION:PT2H
+SUMMARY:Goba M18-1 - Klipperstars M18-1*
+DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545356
+LOCATION:Oosterbliek\, Dr H B Wiardi Beckmanpln 60\, 4207NC GORINCHEM
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

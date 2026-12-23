@@ -87,4 +87,84 @@ DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Fina
 LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539493@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270110T113000
+DURATION:PT2H
+SUMMARY:H.S.V. Basketball X12-2 - H.S.V. Basketball X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539493
+LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539495@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T140000
+DURATION:PT2H
+SUMMARY:Bedum Blues X12-1 - H.S.V. Basketball X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539495
+LOCATION:De Beemden\, Sportlaan 14\, 9781CL BEDUM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539498@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270206T090000
+DURATION:PT2H
+SUMMARY:H.S.V. Basketball X12-2 - BV Exercitia '73 V12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539498
+LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539501@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T093000
+DURATION:PT2H
+SUMMARY:H.S.V. Basketball X12-2 - Celeritas-Donar X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539501
+LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539503@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270307T111500
+DURATION:PT2H
+SUMMARY:H.S.V. Basketball X12-1 - H.S.V. Basketball X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539503
+LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539507@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T090000
+DURATION:PT2H
+SUMMARY:Celeritas-Donar X12-1 - H.S.V. Basketball X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539507
+LOCATION:Vinkhuizen\, Radiumstraat 150\, 9743SV GRONINGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539508@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T090000
+DURATION:PT2H
+SUMMARY:H.S.V. Basketball X12-2 - Bedum Blues X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539508
+LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539510@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270417T091500
+DURATION:PT2H
+SUMMARY:BV Exercitia '73 V12-1 - H.S.V. Basketball X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539510
+LOCATION:Sporthal Groote Veen\, Boomgaard 7\, 9761TM EELDE
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

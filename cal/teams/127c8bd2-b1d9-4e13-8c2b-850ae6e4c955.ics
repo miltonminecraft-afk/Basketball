@@ -97,4 +97,104 @@ DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Fina
 LOCATION:De Duikelaar\, Zuidplaslaan 550\, 2743CT WADDINXVEEN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538462@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T111500
+DURATION:PT2H
+SUMMARY:BV Voorne X12-2 - Green Eagles X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538462
+LOCATION:DukdalfBRES\, Reede 2 a\, 3232CV BRIELLE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538467@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T093000
+DURATION:PT2H
+SUMMARY:BV Voorne X12-2 - Hurricanes X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538467
+LOCATION:DukdalfBRES\, Reede 2 a\, 3232CV BRIELLE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538469@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T140000
+DURATION:PT2H
+SUMMARY:Green Eagles X12-3 - BV Voorne X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538469
+LOCATION:Wethouder Smithal\, Westeinde 96\, 3146BZ MAASSLUIS
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538472@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270206T100000
+DURATION:PT2H
+SUMMARY:Westland Stars X12-4 - BV Voorne X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538472
+LOCATION:Sosefhal\, Strijphorst 1\, 2675WN HONSELERSDIJK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538474@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T120000
+DURATION:PT2H
+SUMMARY:BV Voorne X12-2 - DAS X12-3
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538474
+LOCATION:DukdalfBRES\, Reede 2 a\, 3232CV BRIELLE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538478@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T120000
+DURATION:PT2H
+SUMMARY:Green Eagles X12-2 - BV Voorne X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538478
+LOCATION:Wethouder Smithal\, Westeinde 96\, 3146BZ MAASSLUIS
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538481@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T093000
+DURATION:PT2H
+SUMMARY:BV Voorne X12-2 - Green Eagles X12-3
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538481
+LOCATION:DukdalfBRES\, Reede 2 a\, 3232CV BRIELLE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538483@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270321T123000
+DURATION:PT2H
+SUMMARY:DAS X12-3 - BV Voorne X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538483
+LOCATION:Korba sporthal\, Schoemakerstraat 340\, 2629HP DELFT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538486@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T120000
+DURATION:PT2H
+SUMMARY:Hurricanes X12-2 - BV Voorne X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538486
+LOCATION:Den Oert\, J. Witteveenlaan 1\, 3201LX SPIJKENISSE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538491@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T093000
+DURATION:PT2H
+SUMMARY:BV Voorne X12-2 - Westland Stars X12-4
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538491
+LOCATION:DukdalfBRES\, Reede 2 a\, 3232CV BRIELLE
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

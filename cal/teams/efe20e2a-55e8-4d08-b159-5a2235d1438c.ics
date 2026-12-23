@@ -97,4 +97,104 @@ DESCRIPTION:Vrouwen U22 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Fina
 LOCATION:Sporthal Lunetten\, Zwarte Woud 201\, 3524SG UTRECHT
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546088@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270110T143000
+DURATION:PT2H
+SUMMARY:Gennep Cougars V22-1 - Pluto V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546088
+LOCATION:Pica Mare 2\, Picardie 34\, 6591JE GENNEP
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546092@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T174500
+DURATION:PT2H
+SUMMARY:Pluto V22-1 - The Black Eagles V22-2
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546092
+LOCATION:Tarthorst\, Tarthorst 152\, 6708JD WAGENINGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546096@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T200000
+DURATION:PT2H
+SUMMARY:BC Eindhoven V22-1 - Pluto V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546096
+LOCATION:Achtse Barrier\, Savoiepad 14\, 5627DX EINDHOVEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546099@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270220T160000
+DURATION:PT2H
+SUMMARY:WYBA basketbalvereniging V22-2 - Pluto V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546099
+LOCATION:Sportcentrum Arcus\, Campuslaan 4\, 6602HX WIJCHEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546101@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270227T134500
+DURATION:PT2H
+SUMMARY:Arnhem Eagles V22-1 - Pluto V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546101
+LOCATION:MFC de Omnibus\, Pallas Atheneplein 2\, 6846XA ARNHEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546104@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T163000
+DURATION:PT2H
+SUMMARY:Pluto V22-1 - Gennep Cougars V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546104
+LOCATION:Tarthorst\, Tarthorst 152\, 6708JD WAGENINGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546106@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T180000
+DURATION:PT2H
+SUMMARY:Pluto V22-1 - BC Eindhoven V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546106
+LOCATION:Tarthorst\, Tarthorst 152\, 6708JD WAGENINGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546110@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T180000
+DURATION:PT2H
+SUMMARY:Pluto V22-1 - Arnhem Eagles V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546110
+LOCATION:Tarthorst\, Tarthorst 152\, 6708JD WAGENINGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546113@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T140000
+DURATION:PT2H
+SUMMARY:The Black Eagles V22-2 - Pluto V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546113
+LOCATION:De Hazelaar\, T.M. Kortenhorstlaan 6\, 5244GD ROSMALEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546116@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T180000
+DURATION:PT2H
+SUMMARY:Pluto V22-1 - WYBA basketbalvereniging V22-2
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546116
+LOCATION:Tarthorst\, Tarthorst 152\, 6708JD WAGENINGEN
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

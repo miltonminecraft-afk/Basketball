@@ -107,4 +107,104 @@ DESCRIPTION:Mannen U16 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Final
 LOCATION:MFC de Omnibus\, Pallas Atheneplein 2\, 6846XA ARNHEM
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544139@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T160000
+DURATION:PT2H
+SUMMARY:Break Stars M16-1 - Crackerjacks M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544139
+LOCATION:De Trits\, Goeman Borgesiuslaan 2\, 3741CR BAARN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544145@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T103000
+DURATION:PT2H
+SUMMARY:Crackerjacks M16-2 - BC Utrecht Cangeroes M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544145
+LOCATION:Zielhorst\, Trompetstraat 3\, 3822CK AMERSFOORT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544141@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T171500
+DURATION:PT2H
+SUMMARY:Quick Lions M16-1 - Crackerjacks M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544141
+LOCATION:De Zandzee\, Struikheiweg 14\, 1406TK BUSSUM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544149@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270206T171500
+DURATION:PT2H
+SUMMARY:Crackerjacks M16-2 - Utrecht Basketball M16-3 M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544149
+LOCATION:Zielhorst\, Trompetstraat 3\, 3822CK AMERSFOORT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544152@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270214T164500
+DURATION:PT2H
+SUMMARY:Woodpeckers M16-2 - Crackerjacks M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544152
+LOCATION:De Slinger\, Kamillehof 24\, 3991GZ HOUTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544155@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T140000
+DURATION:PT2H
+SUMMARY:Crackerjacks M16-2 - Break Stars M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544155
+LOCATION:Zielhorst\, Trompetstraat 3\, 3822CK AMERSFOORT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544157@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270314T130000
+DURATION:PT2H
+SUMMARY:BC Utrecht Cangeroes M16-1 - Crackerjacks M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544157
+LOCATION:Sporthal Lunetten\, Zwarte Woud 201\, 3524SG UTRECHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544161@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T123000
+DURATION:PT2H
+SUMMARY:Crackerjacks M16-2 - Woodpeckers M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544161
+LOCATION:Zielhorst\, Trompetstraat 3\, 3822CK AMERSFOORT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544164@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270404T131500
+DURATION:PT2H
+SUMMARY:Crackerjacks M16-2 - Quick Lions M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544164
+LOCATION:Zielhorst\, Trompetstraat 3\, 3822CK AMERSFOORT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-544166@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270411T130000
+DURATION:PT2H
+SUMMARY:Utrecht Basketball M16-3 M16-1 - Crackerjacks M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544166
+LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

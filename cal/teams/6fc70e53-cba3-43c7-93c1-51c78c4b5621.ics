@@ -117,4 +117,84 @@ DESCRIPTION:Gemengd U10 Regionaal 1e Helft Competitie - 4e divisie\nStatus: Fina
 LOCATION:De Duikelaar\, Zuidplaslaan 550\, 2743CT WADDINXVEEN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536612@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T153000
+DURATION:PT2H
+SUMMARY:Waterdragers X10-2 - Waterdragers X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536612
+LOCATION:Parkzoomhal\, Iersestraat 15\, 2912TH NIEUWERKERK AD IJSSEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536617@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T100000
+DURATION:PT2H
+SUMMARY:Cady '73 X10-1 - Waterdragers X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536617
+LOCATION:Sporthal De Lijster\, Lijstersingel 20\, 2902JD CAPELLE AAN DEN IJSSEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536619@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T100000
+DURATION:PT2H
+SUMMARY:BV Krimpen X10-1 - Waterdragers X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536619
+LOCATION:De Populier\, Populierenlaan 1\, 2925CP KRIMPEN AAN DEN IJSSEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536621@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T120000
+DURATION:PT2H
+SUMMARY:BV Squirrels X10-2 - Waterdragers X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536621
+LOCATION:Sporthal Oostmeer\, Het Hoge Land 19\, 2652EA BERKEL EN RODENRIJS
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536622@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T093000
+DURATION:PT2H
+SUMMARY:Waterdragers X10-1 - Waterdragers X10-2
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536622
+LOCATION:Parkzoomhal\, Iersestraat 15\, 2912TH NIEUWERKERK AD IJSSEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536624@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T093000
+DURATION:PT2H
+SUMMARY:Waterdragers X10-1 - Cady '73 X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536624
+LOCATION:Parkzoomhal\, Iersestraat 15\, 2912TH NIEUWERKERK AD IJSSEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536627@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T093000
+DURATION:PT2H
+SUMMARY:Waterdragers X10-1 - BV Squirrels X10-2
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536627
+LOCATION:Parkzoomhal\, Iersestraat 15\, 2912TH NIEUWERKERK AD IJSSEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-536631@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T113000
+DURATION:PT2H
+SUMMARY:Waterdragers X10-1 - BV Krimpen X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536631
+LOCATION:Parkzoomhal\, Iersestraat 15\, 2912TH NIEUWERKERK AD IJSSEL
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

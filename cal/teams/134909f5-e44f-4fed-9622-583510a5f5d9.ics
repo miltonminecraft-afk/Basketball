@@ -87,4 +87,104 @@ DESCRIPTION:Gemengd U12 Regionaal 1e Helft Competitie - 5e divisie\nStatus: Fina
 LOCATION:Stadssporthal\, Stadswegske 8\, 6131AG SITTARD
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538264@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T110000
+DURATION:PT2H
+SUMMARY:BC Bumpers X12-1* - Springfield '75 X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538264
+LOCATION:Stadssporthal\, Stadswegske 8\, 6131AG SITTARD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538265@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270117T121500
+DURATION:PT2H
+SUMMARY:Springfield '75 X12-1 - BC Bumpers X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538265
+LOCATION:Het Anker\, Ankersweg 52\, 6121AT BUCHTEN-BORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538270@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270124T121500
+DURATION:PT2H
+SUMMARY:Springfield '75 X12-1 - Fanatics '71 X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538270
+LOCATION:Het Anker\, Ankersweg 52\, 6121AT BUCHTEN-BORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538271@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270221T100000
+DURATION:PT2H
+SUMMARY:Basketbal Academie Limburg X12-2 - Springfield '75 X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538271
+LOCATION:Boshoven\, Vrakkerveld 2\, 6002AZ WEERT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538277@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270307T121500
+DURATION:PT2H
+SUMMARY:Springfield '75 X12-1 - BC Bumpers X12-1*
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538277
+LOCATION:Het Anker\, Ankersweg 52\, 6121AT BUCHTEN-BORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538280@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T100000
+DURATION:PT2H
+SUMMARY:Fanatics '71 X12-1 - Springfield '75 X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538280
+LOCATION:Jo Gerrishal\, Achilleslaan 2 a\, 6042JV ROERMOND
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538283@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270321T121500
+DURATION:PT2H
+SUMMARY:Springfield '75 X12-1 - BC Titans X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538283
+LOCATION:Het Anker\, Ankersweg 52\, 6121AT BUCHTEN-BORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538288@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T130000
+DURATION:PT2H
+SUMMARY:BC Bumpers X12-2 - Springfield '75 X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538288
+LOCATION:Stadssporthal\, Stadswegske 8\, 6131AG SITTARD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538289@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270411T121500
+DURATION:PT2H
+SUMMARY:Springfield '75 X12-1 - Basketbal Academie Limburg X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538289
+LOCATION:Het Anker\, Ankersweg 52\, 6121AT BUCHTEN-BORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538274@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270418T110000
+DURATION:PT2H
+SUMMARY:BC Titans X12-1 - Springfield '75 X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538274
+LOCATION:Sporthal Vie\, Vieboulevard 21\, 6461ND KERKRADE
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

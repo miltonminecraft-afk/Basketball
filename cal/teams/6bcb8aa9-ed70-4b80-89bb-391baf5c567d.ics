@@ -87,4 +87,104 @@ DESCRIPTION:Vrouwen U22 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Fina
 LOCATION:De Hazelaar\, T.M. Kortenhorstlaan 6\, 5244GD ROSMALEN
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546178@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T180000
+DURATION:PT2H
+SUMMARY:BV Orca's V22-1 - WSV V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546178
+LOCATION:Sporthal de Vlechttuinen\, Vlechttuinen 8\, 8322BA URK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546182@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T120000
+DURATION:PT2H
+SUMMARY:WSV V22-1 - Peatminers V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546182
+LOCATION:WSV Sporthal\, De Voorwaarts 450\, 7321MG APELDOORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546186@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T190000
+DURATION:PT2H
+SUMMARY:Dyna '75 V22-1 - WSV V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546186
+LOCATION:Sportstad Heerenveen\, Abe Lenstra boulevard 23 Q\, 8448JA HEERENVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546189@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270207T110000
+DURATION:PT2H
+SUMMARY:Almere Pioneers V22-1* - WSV V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546189
+LOCATION:Almere Waterwijk\, IJsselmeerweg 48\, 1316RK ALMERE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546191@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T134500
+DURATION:PT2H
+SUMMARY:Crackerjacks V22-1 - WSV V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546191
+LOCATION:Zielhorst\, Trompetstraat 3\, 3822CK AMERSFOORT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546194@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T180000
+DURATION:PT2H
+SUMMARY:WSV V22-1 - BV Orca's V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546194
+LOCATION:WSV Sporthal\, De Voorwaarts 450\, 7321MG APELDOORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546196@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270313T160000
+DURATION:PT2H
+SUMMARY:WSV V22-1 - Dyna '75 V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546196
+LOCATION:WSV Sporthal\, De Voorwaarts 450\, 7321MG APELDOORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546200@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T200000
+DURATION:PT2H
+SUMMARY:WSV V22-1 - Crackerjacks V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546200
+LOCATION:WSV Sporthal\, De Voorwaarts 450\, 7321MG APELDOORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546203@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T190000
+DURATION:PT2H
+SUMMARY:Peatminers V22-1 - WSV V22-1
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546203
+LOCATION:De Stamper\, Schout Doddestraat 11\, 7671GT VRIEZENVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546206@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T160000
+DURATION:PT2H
+SUMMARY:WSV V22-1 - Almere Pioneers V22-1*
+DESCRIPTION:Vrouwen U22 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546206
+LOCATION:WSV Sporthal\, De Voorwaarts 450\, 7321MG APELDOORN
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

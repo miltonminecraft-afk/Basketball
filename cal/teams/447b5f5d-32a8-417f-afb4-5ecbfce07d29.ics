@@ -87,4 +87,104 @@ DESCRIPTION:Vrouwen U16 Regionaal 1e Helft Competitie - 3e divisie\nStatus: Fina
 LOCATION:Karekiet\, Karekietpark 2\, 1444HV PURMEREND
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542481@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T121500
+DURATION:PT2H
+SUMMARY:Forwodians V16-1 - BC Triple ThreaT V16-2
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542481
+LOCATION:De Schans\, Nijverheidsweg 6\, 2215MH VOORHOUT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542485@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270124T131500
+DURATION:PT2H
+SUMMARY:BC Triple ThreaT V16-2 - BC Flying Oost V16-1
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542485
+LOCATION:Spaarnehal\, Fie Carelsenplein 1\, 2036AM HAARLEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542479@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T143000
+DURATION:PT2H
+SUMMARY:Alkm.Guardians V16-1 - BC Triple ThreaT V16-2
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542479
+LOCATION:Hoornse Vaart\, Hertog Aalbrechtweg 4\, 1823DL ALKMAAR
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542489@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270206T160000
+DURATION:PT2H
+SUMMARY:BC Triple ThreaT V16-2 - GBI van Dijk Grasshoppers V16-2
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542489
+LOCATION:Spaarnehal\, Fie Carelsenplein 1\, 2036AM HAARLEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542492@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T123000
+DURATION:PT2H
+SUMMARY:VBC Akrides V16-1 - BC Triple ThreaT V16-2
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542492
+LOCATION:Sporthal IJmuiden-Oost\, Tiberiusplein 6\, 1971HN IJMUIDEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542495@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270307T094500
+DURATION:PT2H
+SUMMARY:BC Triple ThreaT V16-2 - Alkm.Guardians V16-1
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542495
+LOCATION:Spaarnehal\, Fie Carelsenplein 1\, 2036AM HAARLEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542497@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270314T100000
+DURATION:PT2H
+SUMMARY:BC Flying Oost V16-1 - BC Triple ThreaT V16-2
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542497
+LOCATION:Sporthal Zeeburg\, Insulindeweg 1001\, 1095DH AMSTERDAM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542501@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T154500
+DURATION:PT2H
+SUMMARY:BC Triple ThreaT V16-2 - VBC Akrides V16-1
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542501
+LOCATION:Spaarnehal\, Fie Carelsenplein 1\, 2036AM HAARLEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542504@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270403T141500
+DURATION:PT2H
+SUMMARY:BC Triple ThreaT V16-2 - Forwodians V16-1
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542504
+LOCATION:Spaarnehal\, Fie Carelsenplein 1\, 2036AM HAARLEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542506@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270410T141500
+DURATION:PT2H
+SUMMARY:GBI van Dijk Grasshoppers V16-2 - BC Triple ThreaT V16-2
+DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542506
+LOCATION:Cleyn Duin\, Stadhoudersdreef 1\, 2224BN KATWIJK ZH
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
