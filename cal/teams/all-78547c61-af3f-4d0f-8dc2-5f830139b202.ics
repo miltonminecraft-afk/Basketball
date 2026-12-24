@@ -2298,6 +2298,16 @@ LOCATION:In de Roos\, Commandobaan 8\, 4706CL ROOSENDAAL
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-504626@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270109T184500
+DURATION:PT2H
+SUMMARY:Barons Breda Basketball V18-1 - Springfield V18-1
+DESCRIPTION:Vrouwen U18 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 504626
+LOCATION:De Doelen\, Doelen 7\, 4813GP BREDA
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-539912@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270110T101500
@@ -2794,16 +2804,6 @@ DTSTART;TZID=Europe/Amsterdam:20270206T140000
 DURATION:PT2H
 SUMMARY:Barons Breda Basketball V16-1 - CBV Binnenland V16-1
 DESCRIPTION:Vrouwen U16 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 547462
-LOCATION:De Doelen\, Doelen 7\, 4813GP BREDA
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-504626@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T220000
-DURATION:PT2H
-SUMMARY:Barons Breda Basketball V18-1 - Springfield V18-1
-DESCRIPTION:Vrouwen U18 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 504626
 LOCATION:De Doelen\, Doelen 7\, 4813GP BREDA
 STATUS:CONFIRMED
 END:VEVENT

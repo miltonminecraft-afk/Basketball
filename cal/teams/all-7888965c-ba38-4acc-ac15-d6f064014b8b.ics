@@ -5798,6 +5798,16 @@ LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-547938@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270114T200000
+DURATION:PT2H
+SUMMARY:Zorg en Zekerheid MSE-1 - Donar Groningen MSE-1
+DESCRIPTION:Mannen Senioren (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 547938
+LOCATION:Sportcomplex 1574\, Telderskade 399\, 2321TR LEIDEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-547426@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270115T203000
@@ -6275,16 +6285,6 @@ DURATION:PT2H
 SUMMARY:Orange Lions Academy VSE-1 - Zorg en Zekerheid VSE-1
 DESCRIPTION:Vrouwen Senioren Landelijk - Women's Basketball League\nStatus: Planned\nFOYS wedstrijd-ID: 506442
 LOCATION:Sporthallen Zuid\, Burgerweeshuispad 54\, 1076EP AMSTERDAM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-547938@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270120T203000
-DURATION:PT2H
-SUMMARY:Zorg en Zekerheid MSE-1 - Donar Groningen MSE-1
-DESCRIPTION:Mannen Senioren (Basketball Cup) - Kwartfinales\nStatus: Planned\nFOYS wedstrijd-ID: 547938
-LOCATION:Sportcomplex 1574\, Telderskade 399\, 2321TR LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6955,16 +6955,6 @@ DURATION:PT2H
 SUMMARY:BS Leiden VSE-3 - U.S. VSE-4*
 DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505112
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-542118@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T000000
-DURATION:PT2H
-SUMMARY:CobraNova X14-1 - BS Leiden X14-1
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542118
-LOCATION:Forum Kwadraat\, De Vliegerlaan 2 4\, 2273BV VOORBURG
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -7795,6 +7785,16 @@ DURATION:PT2H
 SUMMARY:Partena Professional Okapi Aalst MSE-4 - Zorg en Zekerheid MSE-1
 DESCRIPTION:Mannen Senioren Landelijk - BNXT League\nStatus: Planned\nFOYS wedstrijd-ID: 516483
 LOCATION:Okapi Forum [Okapi Aalst]\, Albrechtlaan 115\, 9300 Aalst
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-505084@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270220T143000
+DURATION:PT2H
+SUMMARY:BS Leiden VSE-3 - SV Argon VSE-1*
+DESCRIPTION:Vrouwen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 505084
+LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -9738,16 +9738,6 @@ LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-547250@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270410T000000
-DURATION:PT2H
-SUMMARY:Basketball Academy Utrecht M12-1 M12-1 - Zorg en Zekerheid M12-1
-DESCRIPTION:Mannen U12 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 547250
-LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-539281@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270410T103000
@@ -10188,6 +10178,16 @@ LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-547250@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270417T150000
+DURATION:PT2H
+SUMMARY:Basketball Academy Utrecht M12-1 M12-1 - Zorg en Zekerheid M12-1
+DESCRIPTION:Mannen U12 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 547250
+LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-547433@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270417T150000
@@ -10214,6 +10214,16 @@ DTSTART;TZID=Europe/Amsterdam:20270418T143000
 DURATION:PT2H
 SUMMARY:CobraNova X14-3 - BS Leiden X14-5
 DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540627
+LOCATION:Forum Kwadraat\, De Vliegerlaan 2 4\, 2273BV VOORBURG
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542118@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270418T143000
+DURATION:PT2H
+SUMMARY:CobraNova X14-1 - BS Leiden X14-1
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542118
 LOCATION:Forum Kwadraat\, De Vliegerlaan 2 4\, 2273BV VOORBURG
 STATUS:CONFIRMED
 END:VEVENT

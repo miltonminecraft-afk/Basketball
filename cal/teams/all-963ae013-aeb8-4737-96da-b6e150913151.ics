@@ -3628,16 +3628,6 @@ LOCATION:De Sneker Sporthal\, van Giffenstraat 3\, 8601EX SNEEK
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-542664@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270123T000000
-DURATION:PT2H
-SUMMARY:SIETSEMA Highlanders M16-1 - BV Groningen M16-4
-DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542664
-LOCATION:De Mencke\, Sportlaan 4\, 9981JZ UITHUIZEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-542025@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270123T090000
@@ -3928,6 +3918,16 @@ LOCATION:Gomarus College\, Vondelpad 3\, 9721LX GRONINGEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-537008@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T133000
+DURATION:PT2H
+SUMMARY:M&F Security Typhoons'23 X10-1 - BV Groningen X10-2
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537008
+LOCATION:Sportcentrum De Kalkwijck\, Nieuweweg 6\, 9603BM HOOGEZAND
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-512348@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T140000
@@ -3985,6 +3985,16 @@ DURATION:PT2H
 SUMMARY:BV Exercitia '73 MSE-1 - BV Groningen MSE-3
 DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 507097
 LOCATION:Sporthal Groote Veen\, Boomgaard 7\, 9761TM EELDE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542664@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T171500
+DURATION:PT2H
+SUMMARY:SIETSEMA Highlanders M16-1 - BV Groningen M16-4
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542664
+LOCATION:De Mencke\, Sportlaan 4\, 9981JZ UITHUIZEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4655,16 +4665,6 @@ DURATION:PT2H
 SUMMARY:BV Groningen M16-3 - H.S.V. Basketball M16-2
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543459
 LOCATION:Gomarus College\, Vondelpad 3\, 9721LX GRONINGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-537008@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270306T100000
-DURATION:PT2H
-SUMMARY:M&F Security Typhoons'23 X10-1 - BV Groningen X10-2
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537008
-LOCATION:Sportcentrum De Kalkwijck\, Nieuweweg 6\, 9603BM HOOGEZAND
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

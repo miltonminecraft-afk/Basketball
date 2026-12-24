@@ -260,7 +260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-541610@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270109T000000
+DTSTART;TZID=Europe/Amsterdam:20270109T153000
 DURATION:PT2H
 SUMMARY:SIETSEMA Highlanders X14-1 - Aquila X14-2
 DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 541610
@@ -270,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-542660@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270109T000000
+DTSTART;TZID=Europe/Amsterdam:20270109T171500
 DURATION:PT2H
 SUMMARY:SIETSEMA Highlanders M16-1 - RHINO Basketball M16-1*
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542660
@@ -318,16 +318,6 @@ LOCATION:Sportcentrum De Kalkwijck\, Nieuweweg 6\, 9603BM HOOGEZAND
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-515189@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270123T000000
-DURATION:PT2H
-SUMMARY:SIETSEMA Highlanders MSE-1 - M&F Security Typhoons'23 MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 515189
-LOCATION:De Mencke\, Sportlaan 4\, 9981JZ UITHUIZEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-541614@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270123T000000
@@ -338,9 +328,19 @@ LOCATION:De Mencke\, Sportlaan 4\, 9981JZ UITHUIZEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-515189@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270123T190000
+DURATION:PT2H
+SUMMARY:SIETSEMA Highlanders MSE-1 - M&F Security Typhoons'23 MSE-2
+DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 515189
+LOCATION:De Mencke\, Sportlaan 4\, 9981JZ UITHUIZEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-542664@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270123T000000
+DTSTART;TZID=Europe/Amsterdam:20270130T171500
 DURATION:PT2H
 SUMMARY:SIETSEMA Highlanders M16-1 - BV Groningen M16-4
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542664
@@ -360,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-541618@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T000000
+DTSTART;TZID=Europe/Amsterdam:20270206T153000
 DURATION:PT2H
 SUMMARY:SIETSEMA Highlanders X14-1 - Bedum Blues X14-1
 DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 541618
@@ -370,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-542668@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T000000
+DTSTART;TZID=Europe/Amsterdam:20270206T171500
 DURATION:PT2H
 SUMMARY:SIETSEMA Highlanders M16-1 - Assist M16-2
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542668
@@ -510,7 +510,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-541633@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270403T000000
+DTSTART;TZID=Europe/Amsterdam:20270403T153000
 DURATION:PT2H
 SUMMARY:SIETSEMA Highlanders X14-1 - Celeritas-Donar X14-2
 DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 541633
@@ -520,7 +520,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-542683@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270403T000000
+DTSTART;TZID=Europe/Amsterdam:20270403T171500
 DURATION:PT2H
 SUMMARY:SIETSEMA Highlanders M16-1 - Zuidlaren Trojans M16-1
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542683
