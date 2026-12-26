@@ -148,16 +148,6 @@ LOCATION:sporthal De Sypel\, Parkweg 4\, 3842AD HARDERWIJK
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-537331@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270313T000000
-DURATION:PT2H
-SUMMARY:Ceres X10-1 - Break Stars X10-1
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537331
-LOCATION:Bosbadhal\, Boslaan 30\, 8302AB EMMELOORD
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-537333@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270320T110000
@@ -165,6 +155,16 @@ DURATION:PT2H
 SUMMARY:Almere Pioneers X10-1 - Ceres X10-1
 DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537333
 LOCATION:Almere Poort\, Pierre de Coubertinlaan 7\, 1362LA ALMERE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-537331@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270327T123000
+DURATION:PT2H
+SUMMARY:Ceres X10-1 - Break Stars X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537331
+LOCATION:Bosbadhal\, Boslaan 30\, 8302AB EMMELOORD
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

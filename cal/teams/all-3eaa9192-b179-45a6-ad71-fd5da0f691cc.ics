@@ -2498,6 +2498,16 @@ LOCATION:De Duikelaar\, Zuidplaslaan 550\, 2743CT WADDINXVEEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-540058@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T133000
+DURATION:PT2H
+SUMMARY:DAS V14-1 - Bouncers Basketball V14-1
+DESCRIPTION:Vrouwen U14 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540058
+LOCATION:Korba sporthal\, Schoemakerstraat 340\, 2629HP DELFT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-512348@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T140000
@@ -2528,16 +2538,6 @@ LOCATION:De Duikelaar\, Zuidplaslaan 550\, 2743CT WADDINXVEEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-540058@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T000000
-DURATION:PT2H
-SUMMARY:DAS V14-1 - Bouncers Basketball V14-1
-DESCRIPTION:Vrouwen U14 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540058
-LOCATION:Korba sporthal\, Schoemakerstraat 340\, 2629HP DELFT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-544095@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270206T093000
@@ -2565,16 +2565,6 @@ DURATION:PT2H
 SUMMARY:Silvertown Lions M16-2 - Bouncers Basketball M16-3*
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543167
 LOCATION:De Meent\, Bergambachterstraat 1A\, 2871WG Schoonhoven
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-537512@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T104500
-DURATION:PT2H
-SUMMARY:MSV Basketbal X10-1 - Bouncers Basketball X10-1
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537512
-LOCATION:Sportpark Duinwetering\, Duinwetering 105\, 2203HM NOORDWIJK ZH
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3425,6 +3415,16 @@ DURATION:PT2H
 SUMMARY:Twente Buzzards M22-1 - Bouncers Basketball M22-1
 DESCRIPTION:Mannen U22 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 512546
 LOCATION:Hasseler Es\, Henry Woodstraat 1\, 7558CM HENGELO OV
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-537512@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270327T110000
+DURATION:PT2H
+SUMMARY:MSV Basketbal X10-1 - Bouncers Basketball X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537512
+LOCATION:Sportpark Duinwetering\, Duinwetering 105\, 2203HM NOORDWIJK ZH
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

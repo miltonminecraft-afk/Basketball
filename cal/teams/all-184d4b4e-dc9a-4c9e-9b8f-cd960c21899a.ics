@@ -878,26 +878,6 @@ LOCATION:De Trits\, Goeman Borgesiuslaan 2\, 3741CR BAARN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-543273@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270116T000000
-DURATION:PT2H
-SUMMARY:BC Utrecht Cangeroes M16-4 - Break Stars M16-2
-DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543273
-LOCATION:Sporthal Lunetten\, Zwarte Woud 201\, 3524SG UTRECHT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-544143@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270116T000000
-DURATION:PT2H
-SUMMARY:BC Utrecht Cangeroes M16-1 - Break Stars M16-1
-DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544143
-LOCATION:Sporthal Lunetten\, Zwarte Woud 201\, 3524SG UTRECHT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-537315@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270116T110000
@@ -1018,6 +998,16 @@ LOCATION:De Slinger\, Kamillehof 24\, 3991GZ HOUTEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-544143@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T133000
+DURATION:PT2H
+SUMMARY:BC Utrecht Cangeroes M16-1 - Break Stars M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544143
+LOCATION:Sporthal Lunetten\, Zwarte Woud 201\, 3524SG UTRECHT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-509819@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T144500
@@ -1025,6 +1015,16 @@ DURATION:PT2H
 SUMMARY:Crackerjacks MSE-3 - Break Stars MSE-1
 DESCRIPTION:Mannen Senioren Regionaal - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 509819
 LOCATION:Zielhorst\, Trompetstraat 3\, 3822CK AMERSFOORT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-543273@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270131T124500
+DURATION:PT2H
+SUMMARY:BC Utrecht Cangeroes M16-4 - Break Stars M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543273
+LOCATION:Sporthal Lunetten\, Zwarte Woud 201\, 3524SG UTRECHT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1218,16 +1218,6 @@ LOCATION:De Trits\, Goeman Borgesiuslaan 2\, 3741CR BAARN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-543285@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270306T000000
-DURATION:PT2H
-SUMMARY:Quick Lions M16-2 - Break Stars M16-2
-DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543285
-LOCATION:De Zandzee\, Struikheiweg 14\, 1406TK BUSSUM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-539048@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270306T085500
@@ -1298,13 +1288,13 @@ LOCATION:De Trits\, Goeman Borgesiuslaan 2\, 3741CR BAARN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-537331@basketball-agenda
+UID:foys-match-543285@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270313T000000
+DTSTART;TZID=Europe/Amsterdam:20270306T191500
 DURATION:PT2H
-SUMMARY:Ceres X10-1 - Break Stars X10-1
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537331
-LOCATION:Bosbadhal\, Boslaan 30\, 8302AB EMMELOORD
+SUMMARY:Quick Lions M16-2 - Break Stars M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543285
+LOCATION:De Zandzee\, Struikheiweg 14\, 1406TK BUSSUM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1445,6 +1435,16 @@ DURATION:PT2H
 SUMMARY:Utrecht Basketball M16-3 M16-1 - Break Stars M16-1
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544160
 LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-537331@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270327T123000
+DURATION:PT2H
+SUMMARY:Ceres X10-1 - Break Stars X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537331
+LOCATION:Bosbadhal\, Boslaan 30\, 8302AB EMMELOORD
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
