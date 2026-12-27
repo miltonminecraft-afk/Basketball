@@ -118,16 +118,6 @@ LOCATION:sporthal De Sportwaard\, Oude Bosscheweg 6\, 5301LA ZALTBOMMEL
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-546698@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270220T181500
-DURATION:PT2H
-SUMMARY:Ardito M22-1 - Utrecht Basketball M22-3 M22-3
-DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546698
-LOCATION:sporthal De Sportwaard\, Oude Bosscheweg 6\, 5301LA ZALTBOMMEL
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-546702@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270228T161500
@@ -185,6 +175,16 @@ DURATION:PT2H
 SUMMARY:Utrecht Basketball M22-3 M22-3 - Ardito M22-1
 DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546717
 LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546698@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270417T181500
+DURATION:PT2H
+SUMMARY:Ardito M22-1 - Utrecht Basketball M22-3 M22-3
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546698
+LOCATION:sporthal De Sportwaard\, Oude Bosscheweg 6\, 5301LA ZALTBOMMEL
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

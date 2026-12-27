@@ -3218,6 +3218,16 @@ LOCATION:'t Zandje\, Schimmelweg 202\, 2524XK 'S-GRAVENHAGE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-539382@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T160000
+DURATION:PT2H
+SUMMARY:WBB Giants X12-1 - Utrecht Basketball X12-1 X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539382
+LOCATION:Tuinwijk\, Florastraat 90\, 4613CT BERGEN OP ZOOM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-512343@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T170000
@@ -3625,26 +3635,6 @@ DURATION:PT2H
 SUMMARY:Break Stars M16-1 - Utrecht Basketball M16-3 M16-1
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 544151
 LOCATION:De Trits\, Goeman Borgesiuslaan 2\, 3741CR BAARN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-539382@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270220T160000
-DURATION:PT2H
-SUMMARY:WBB Giants X12-1 - Utrecht Basketball X12-1 X12-1
-DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539382
-LOCATION:Tuinwijk\, Florastraat 90\, 4613CT BERGEN OP ZOOM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-546698@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270220T181500
-DURATION:PT2H
-SUMMARY:Ardito M22-1 - Utrecht Basketball M22-3 M22-3
-DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546698
-LOCATION:sporthal De Sportwaard\, Oude Bosscheweg 6\, 5301LA ZALTBOMMEL
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4855,6 +4845,16 @@ DURATION:PT2H
 SUMMARY:Basketball Academy Utrecht M12-1 M12-1 - Zorg en Zekerheid M12-1
 DESCRIPTION:Mannen U12 Landelijk - Eredivisie\nStatus: Planned\nFOYS wedstrijd-ID: 547250
 LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546698@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270417T181500
+DURATION:PT2H
+SUMMARY:Ardito M22-1 - Utrecht Basketball M22-3 M22-3
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546698
+LOCATION:sporthal De Sportwaard\, Oude Bosscheweg 6\, 5301LA ZALTBOMMEL
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
