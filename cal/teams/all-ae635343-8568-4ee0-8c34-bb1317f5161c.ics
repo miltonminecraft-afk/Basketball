@@ -4008,16 +4008,6 @@ LOCATION:Goudsmithal\, Sportlaan 29\, 1185TB AMSTELVEEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-538032@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270130T110000
-DURATION:PT2H
-SUMMARY:BV Hoofddorp X12-3 - BC Triple ThreaT X12-2
-DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538032
-LOCATION:Sportcomplex Koning Willem-Alexander\, Bennebroekerweg 800\, 2134AB HOOFDDORP
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-539713@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T110000
@@ -6065,6 +6055,16 @@ DURATION:PT2H
 SUMMARY:BS Leiden M22-2 - BV Hoofddorp M22-3
 DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546345
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-538032@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270417T110000
+DURATION:PT2H
+SUMMARY:BV Hoofddorp X12-3 - BC Triple ThreaT X12-2
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538032
+LOCATION:Het Spectrum\, Assumburg 1\, 2135BA HOOFDDORP
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

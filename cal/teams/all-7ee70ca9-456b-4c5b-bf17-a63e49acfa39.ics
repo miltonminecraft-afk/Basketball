@@ -2178,6 +2178,16 @@ LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-537019@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T131500
+DURATION:PT2H
+SUMMARY:H.S.V. Basketball X10-2 - BV Exercitia '73 X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537019
+LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-539495@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T140000
@@ -2214,6 +2224,16 @@ DTSTART;TZID=Europe/Amsterdam:20270130T150000
 DURATION:PT2H
 SUMMARY:H.S.V. Basketball M18-1 - BV Penta M18-1
 DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545908
+LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-540676@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T170000
+DURATION:PT2H
+SUMMARY:H.S.V. Basketball X14-2 - H.S.V. Basketball X14-3
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540676
 LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
 STATUS:CONFIRMED
 END:VEVENT
@@ -3245,26 +3265,6 @@ DURATION:PT2H
 SUMMARY:BV Oaters Joure M18-1 - H.S.V. Basketball M18-2
 DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545595
 LOCATION:Sportfun\, Sewei 3\, 8501SP JOURE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-540676@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270410T180000
-DURATION:PT2H
-SUMMARY:H.S.V. Basketball X14-2 - H.S.V. Basketball X14-3
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 540676
-LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-537019@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270411T110000
-DURATION:PT2H
-SUMMARY:H.S.V. Basketball X10-2 - BV Exercitia '73 X10-1
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537019
-LOCATION:Scharlakenhof\, Geertsemaweg 3\, 9751XA HAREN GN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

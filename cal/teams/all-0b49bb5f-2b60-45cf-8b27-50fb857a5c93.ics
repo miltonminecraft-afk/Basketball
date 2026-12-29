@@ -998,16 +998,6 @@ LOCATION:Sportcentrum Zanderij\, Oude Telgterweg 205\, 3853PG ERMELO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-508851@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270130T163000
-DURATION:PT2H
-SUMMARY:The Jugglers MSE-3 - Be Quick '28 MSE-2
-DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 508851
-LOCATION:Deppenbroek\, Rijnstraat 11\, 7523GD ENSCHEDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-523297@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T170000
@@ -1565,6 +1555,16 @@ DURATION:PT2H
 SUMMARY:Be Quick '28 M16-1 - LB-ZAC M16-2
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543786
 LOCATION:Gerenlanden\, Munterkamp 75\, 8014DM ZWOLLE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-508851@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270417T163000
+DURATION:PT2H
+SUMMARY:The Jugglers MSE-3 - Be Quick '28 MSE-2
+DESCRIPTION:Mannen Senioren Regionaal - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 508851
+LOCATION:Deppenbroek\, Rijnstraat 11\, 7523GD ENSCHEDE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
