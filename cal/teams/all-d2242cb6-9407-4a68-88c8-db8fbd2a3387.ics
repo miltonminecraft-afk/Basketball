@@ -570,7 +570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-538433@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270108T193000
+DTSTART;TZID=Europe/Amsterdam:20270108T190000
 DURATION:PT2H
 SUMMARY:Arta X12-1 - Lay Back Kampen X12-2
 DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538433
@@ -678,16 +678,6 @@ LOCATION:Sporthal de Vlechttuinen\, Vlechttuinen 8\, 8322BA URK
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-537635@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270116T110000
-DURATION:PT2H
-SUMMARY:Arta X12-2 - Lay Back Kampen X12-1
-DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537635
-LOCATION:De Waterwijck\, Gagelsweg 25\, 8331CM STEENWIJK
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-538437@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270116T123000
@@ -695,6 +685,16 @@ DURATION:PT2H
 SUMMARY:Ceres X12-1 - Arta X12-1
 DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538437
 LOCATION:Bosbadhal\, Boslaan 30\, 8302AB EMMELOORD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-537635@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270116T180000
+DURATION:PT2H
+SUMMARY:Arta X12-2 - Lay Back Kampen X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537635
+LOCATION:De Waterwijck\, Gagelsweg 25\, 8331CM STEENWIJK
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

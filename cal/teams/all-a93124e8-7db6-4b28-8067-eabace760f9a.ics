@@ -1818,6 +1818,16 @@ LOCATION:Reggehal\, Nieuwlandsweg 1\, 7461VP RIJSSEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-537563@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T141500
+DURATION:PT2H
+SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-2
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537563
+LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-542090@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270213T141500
@@ -1968,16 +1978,6 @@ LOCATION:Triominos\, Eltensestraat 4\, 6922JB DUIVEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-537563@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270306T000000
-DURATION:PT2H
-SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-2
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537563
-LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-542094@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270306T093000
@@ -2004,6 +2004,16 @@ DTSTART;TZID=Europe/Amsterdam:20270306T123000
 DURATION:PT2H
 SUMMARY:B.V. Isala X10-2 - Hanze Stars X10-1
 DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536839
+LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-537569@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T123000
+DURATION:PT2H
+SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537569
 LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
 STATUS:CONFIRMED
 END:VEVENT
@@ -2365,16 +2375,6 @@ DURATION:PT2H
 SUMMARY:Amical MSE-1 - B.V. Isala MSE-1
 DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 514004
 LOCATION:Diekmanhal\, J.J. van Deinselaan 22\, 7541BR ENSCHEDE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-537569@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270403T000000
-DURATION:PT2H
-SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-1
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537569
-LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

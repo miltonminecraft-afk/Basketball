@@ -3598,16 +3598,6 @@ LOCATION:MFC de Omnibus\, Pallas Atheneplein 2\, 6846XA ARNHEM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-504621@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270130T160000
-DURATION:PT2H
-SUMMARY:Dozy BV Den Helder V18-1 - Arnhem Eagles V18-1
-DESCRIPTION:Vrouwen U18 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 504621
-LOCATION:Sportcentrum Quelderduijn\, Schootenweg 2\, 1785LV DEN HELDER
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-505954@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T174500
@@ -3635,6 +3625,16 @@ DURATION:PT2H
 SUMMARY:Arnhem Eagles VSE-1 - Barons Breda Basketball VSE-1
 DESCRIPTION:Vrouwen Senioren Regionaal - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 503763
 LOCATION:MFC de Omnibus\, Pallas Atheneplein 2\, 6846XA ARNHEM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-504621@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270131T160000
+DURATION:PT2H
+SUMMARY:Dozy BV Den Helder V18-1 - Arnhem Eagles V18-1
+DESCRIPTION:Vrouwen U18 Landelijk - 1e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 504621
+LOCATION:Sportcentrum Quelderduijn\, Schootenweg 2\, 1785LV DEN HELDER
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3875,6 +3875,16 @@ DURATION:PT2H
 SUMMARY:Challenge M18-1 - Arnhem Eagles M18-1
 DESCRIPTION:Mannen U18 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 545810
 LOCATION:De Tinnegieter\, Leigraaf 2\, 6641DH BEUNINGEN GLD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-537563@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270213T141500
+DURATION:PT2H
+SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-2
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537563
+LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4178,16 +4188,6 @@ LOCATION:MFC de Omnibus\, Pallas Atheneplein 2\, 6846XA ARNHEM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-537563@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270306T000000
-DURATION:PT2H
-SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-2
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537563
-LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-539779@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270306T090000
@@ -4235,6 +4235,16 @@ DURATION:PT2H
 SUMMARY:Challenge VSE-1 - Arnhem Eagles VSE-1
 DESCRIPTION:Vrouwen Senioren Regionaal - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 503780
 LOCATION:De Tinnegieter\, Leigraaf 2\, 6641DH BEUNINGEN GLD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-537569@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270306T123000
+DURATION:PT2H
+SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-1
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537569
+LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4975,16 +4985,6 @@ DURATION:PT2H
 SUMMARY:Springfield VSE-1 - Arnhem Eagles VSE-1
 DESCRIPTION:Vrouwen Senioren Regionaal - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 503677
 LOCATION:De Run\, Runweg 11\, 5258BK BERLICUM NB
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-537569@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270403T000000
-DURATION:PT2H
-SUMMARY:B.V. Isala X10-1 - Arnhem Eagles X10-1
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537569
-LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

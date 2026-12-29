@@ -1218,16 +1218,6 @@ LOCATION:Sportcentrum Arcus\, Campuslaan 4\, 6602HX WIJCHEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-543214@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270122T180000
-DURATION:PT2H
-SUMMARY:Jumpers '76 M16-1 - Gennep Cougars M16-1
-DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543214
-LOCATION:De Wetteling\, Zuidsingel 2\, 5802EG VENRAY
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-545054@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270123T114500
@@ -2025,6 +2015,16 @@ DURATION:PT2H
 SUMMARY:Nimma Gemina M16-2 - Gennep Cougars M16-1
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543235
 LOCATION:Ark van Oost\, Cipresstraat 154\, 6523HR NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-543214@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270418T120000
+DURATION:PT2H
+SUMMARY:Jumpers '76 M16-1 - Gennep Cougars M16-1
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543214
+LOCATION:De Wetteling\, Zuidsingel 2\, 5802EG VENRAY
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
