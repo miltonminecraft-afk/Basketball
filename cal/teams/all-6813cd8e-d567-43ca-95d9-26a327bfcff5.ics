@@ -1268,6 +1268,16 @@ LOCATION:De Mene\, Markolle 1\, 7207PA ZUTPHEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-536831@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T130000
+DURATION:PT2H
+SUMMARY:Hanze Stars X10-1 - Olstars X10-1*
+DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536831
+LOCATION:De Mene\, Markolle 1\, 7207PA ZUTPHEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-504559@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270130T140000
@@ -1275,6 +1285,16 @@ DURATION:PT2H
 SUMMARY:WSV VSE-1 - Hanze Stars VSE-1
 DESCRIPTION:Vrouwen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 504559
 LOCATION:WSV Sporthal\, De Voorwaarts 450\, 7321MG APELDOORN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-543807@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T150000
+DURATION:PT2H
+SUMMARY:Hanze Stars M16-1* - Arnhem Eagles M16-2
+DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543807
+LOCATION:De Mene\, Markolle 1\, 7207PA ZUTPHEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1295,16 +1315,6 @@ DURATION:PT2H
 SUMMARY:B.V. Isala M16-2 - Hanze Stars M16-2
 DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543051
 LOCATION:De Kroon\, Koningin Wilhelminalaan 11\, 7415KP DEVENTER
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-536831@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T090000
-DURATION:PT2H
-SUMMARY:Hanze Stars X10-1 - Olstars X10-1*
-DESCRIPTION:Gemengd U10 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 536831
-LOCATION:De Mene\, Markolle 1\, 7207PA ZUTPHEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1374,16 +1384,6 @@ DTSTART;TZID=Europe/Amsterdam:20270206T160000
 DURATION:PT2H
 SUMMARY:Hanze Stars M22-1 - Volic M22-1
 DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546584
-LOCATION:De Mene\, Markolle 1\, 7207PA ZUTPHEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-543807@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270206T174500
-DURATION:PT2H
-SUMMARY:Hanze Stars M16-1* - Arnhem Eagles M16-2
-DESCRIPTION:Mannen U16 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 543807
 LOCATION:De Mene\, Markolle 1\, 7207PA ZUTPHEN
 STATUS:CONFIRMED
 END:VEVENT

@@ -128,6 +128,16 @@ LOCATION:Dudok Arena\, Arena 303\, 1213NW HILVERSUM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-537759@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270131T111500
+DURATION:PT2H
+SUMMARY:Quick Lions X12-2 - ABC Amigos X12-3
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537759
+LOCATION:De Zandzee\, Struikheiweg 14\, 1406TK BUSSUM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-537751@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270206T103000
@@ -145,16 +155,6 @@ DURATION:PT2H
 SUMMARY:ABC Amigos X12-3 - SV Argon X12-1
 DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537755
 LOCATION:Sporthuis Abcoude\, Geinplein 1\, 1391 JN Abcoude
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-537759@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270213T144500
-DURATION:PT2H
-SUMMARY:Quick Lions X12-2 - ABC Amigos X12-3
-DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 537759
-LOCATION:De Zandzee\, Struikheiweg 14\, 1406TK BUSSUM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

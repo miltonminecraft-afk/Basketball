@@ -1878,16 +1878,6 @@ LOCATION:De Klumper\, Papenhoef 2\, 5737BS LIESHOUT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-542168@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270109T000000
-DURATION:PT2H
-SUMMARY:Achilles '71 X14-1 - B.O.B. X14-2
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542168
-LOCATION:De Hongerman\, Hoge Brake 3\, 5672GJ NUENEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-523313@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270109T103000
@@ -2238,16 +2228,6 @@ LOCATION:De Hongerman\, Hoge Brake 3\, 5672GJ NUENEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-539738@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270123T000000
-DURATION:PT2H
-SUMMARY:Achilles '71 V12-1 - B.C. Virtus V12-1
-DESCRIPTION:Vrouwen U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539738
-LOCATION:De Hongerman\, Hoge Brake 3\, 5672GJ NUENEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-542574@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270123T100000
@@ -2435,6 +2415,16 @@ DURATION:PT2H
 SUMMARY:R.B.V.M. RSE-3 - Achilles '71 RSE-1
 DESCRIPTION:Rolstoel Senioren - Rolstoel 2e Divisie\nStatus: Planned\nFOYS wedstrijd-ID: 523320
 LOCATION:Sportzaal Houtkwartier\, Vennemeerstraat 1\, 2334DE LEIDEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-542168@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270130T103000
+DURATION:PT2H
+SUMMARY:Achilles '71 X14-1 - B.O.B. X14-2
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542168
+LOCATION:De Klumper\, Papenhoef 2\, 5737BS LIESHOUT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3285,6 +3275,16 @@ DURATION:PT2H
 SUMMARY:E.L.B.C. V16-1 - Achilles '71 V16-1
 DESCRIPTION:Vrouwen U16 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 542590
 LOCATION:Trivium\, Trivium 60\, 4873LP ETTEN-LEUR
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-539738@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270320T141500
+DURATION:PT2H
+SUMMARY:Achilles '71 V12-1 - B.C. Virtus V12-1
+DESCRIPTION:Vrouwen U12 Regionaal 2e Helft Competitie - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539738
+LOCATION:De Klumper\, Papenhoef 2\, 5737BS LIESHOUT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

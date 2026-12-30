@@ -2530,7 +2530,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:foys-match-507697@basketball-agenda
 DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270221T181500
+DTSTART;TZID=Europe/Amsterdam:20270221T165000
 DURATION:PT2H
 SUMMARY:Nimma Gemina MSE-1 - The Black Eagles MSE-2
 DESCRIPTION:Mannen Senioren Regionaal - 3e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 507697
@@ -2868,16 +2868,6 @@ LOCATION:Sportcentrum Oudenrijn\, Europaweg 48\, 3451HG VLEUTEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-546590@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270313T110000
-DURATION:PT2H
-SUMMARY:Nimma Gemina M22-2* - Volic M22-1
-DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546590
-LOCATION:Ark van Oost\, Cipresstraat 154\, 6523HR NIJMEGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-539591@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270313T121500
@@ -3188,22 +3178,32 @@ LOCATION:Ark van Oost\, Cipresstraat 154\, 6523HR NIJMEGEN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:foys-match-539579@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270327T110000
+DURATION:PT2H
+SUMMARY:Nimma Gemina X12-1 - The Black Eagles X12-1
+DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539579
+LOCATION:De Horstacker\, Horstacker 1401\, 6546EK NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-546590@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270327T110000
+DURATION:PT2H
+SUMMARY:Nimma Gemina M22-2* - Volic M22-1
+DESCRIPTION:Mannen U22 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 546590
+LOCATION:De Horstacker\, Horstacker 1401\, 6546EK NIJMEGEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:foys-match-538609@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270328T110000
 DURATION:PT2H
 SUMMARY:Nimma Gemina X12-3 - Gennep Cougars X12-1
 DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 5e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 538609
-LOCATION:Ark van Oost\, Cipresstraat 154\, 6523HR NIJMEGEN
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foys-match-539579@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270328T110000
-DURATION:PT2H
-SUMMARY:Nimma Gemina X12-1 - The Black Eagles X12-1
-DESCRIPTION:Gemengd U12 Regionaal 2e Helft Competitie - 2e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 539579
 LOCATION:Ark van Oost\, Cipresstraat 154\, 6523HR NIJMEGEN
 STATUS:CONFIRMED
 END:VEVENT

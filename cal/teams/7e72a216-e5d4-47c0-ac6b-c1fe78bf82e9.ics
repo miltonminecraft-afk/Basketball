@@ -158,16 +158,6 @@ LOCATION:De Doelstien\, Woudweg 142\, 9101VL DOKKUM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:foys-match-541511@basketball-agenda
-DTSTAMP:20000101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270212T190000
-DURATION:PT2H
-SUMMARY:ESBC Menhir X14-2 - Dyna '75 X14-1
-DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 541511
-LOCATION:De Sneker Sporthal\, van Giffenstraat 3\, 8601EX SNEEK
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:foys-match-541514@basketball-agenda
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270306T170000
@@ -195,6 +185,16 @@ DURATION:PT2H
 SUMMARY:Dyna '75 X14-1 - ESBC Menhir X14-2
 DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 541520
 LOCATION:Sportstad Heerenveen\, Abe Lenstra boulevard 23 Q\, 8448JA HEERENVEEN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:foys-match-541511@basketball-agenda
+DTSTAMP:20000101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270326T190000
+DURATION:PT2H
+SUMMARY:ESBC Menhir X14-2 - Dyna '75 X14-1
+DESCRIPTION:Gemengd U14 Regionaal 2e Helft Competitie - 4e divisie\nStatus: Planned\nFOYS wedstrijd-ID: 541511
+LOCATION:De Sneker Sporthal\, van Giffenstraat 3\, 8601EX SNEEK
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
